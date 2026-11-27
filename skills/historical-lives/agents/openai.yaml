@@ -1,0 +1,4 @@
+interface:
+  display_name: Historical Lives
+  short_description: Novel sejarah alternatif
+  default_prompt: Mulai kehidupan baru dalam Historical Lives.

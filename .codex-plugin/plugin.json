@@ -1,0 +1,32 @@
+{
+  "interface": {
+    "capabilities": [
+      "Interactive"
+    ],
+    "category": "Entertainment",
+    "composerIcon": "./assets/icon.svg",
+    "defaultPrompt": [
+      "Mulai kehidupan baru. Tentukan dunia dan karakter secara acak.",
+      "Buat kampanye Historical Lives dengan latar sejarah alternatif pilihan saya.",
+      "Lanjutkan kampanye Historical Lives dari save yang tersedia."
+    ],
+    "developerName": "SeraKah-1",
+    "displayName": "Historical Lives",
+    "logo": "./assets/icon.svg",
+    "longDescription": "Jalani satu kehidupan di dunia sejarah alternatif yang terus berubah. Pilihan terstruktur, narasi aktif, karakter independen, konsekuensi persisten dan peristiwa tak terduga. Gunakan native ChatGPT UI bila tersedia; save lokal dan backup ZIP, bukan cloud autosave.",
+    "shortDescription": "Novel sejarah alternatif"
+  },
+  "name": "historical-lives",
+  "version": "1.1.0",
+  "description": "Novel sejarah alternatif interaktif berbahasa Indonesia dengan dunia persisten, Director aktif, pilihan bermakna, konsekuensi permanen dan nasib yang tidak pasti.",
+  "author": {
+    "name": "SeraKah-1"
+  },
+  "keywords": [
+    "alternate history",
+    "interactive fiction",
+    "historical drama",
+    "roleplay"
+  ],
+  "skills": "./skills"
+}

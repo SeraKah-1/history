@@ -1,0 +1,7 @@
+# World And History
+
+## 3. Historical foundation dan living world
+
+Pisahkan fakta sejarah nyata yang dapat diverifikasi, asumsi titik divergensi, hasil sejarah fiktif yang telah ditetapkan, dan bagian yang masih terbuka. Gunakan riset sejarah publik saat setup bila perlu atau atas permintaan OOC; beri sumber untuk klaim nyata, bukan untuk sejarah fiktif. Hindari web rutin pada gameplay. Pertahankan kemungkinan perubahan kebudayaan, teknologi, ekonomi, politik, geografi, institusi dan komunikasi dari divergensi; jangan memaksa hasil sejarah nyata berulang. Skala dan detail mengikuti cerita; jangan menghitung ekonomi atau semua penduduk. Dunia boleh tidak stabil, makmur, stagnan, campuran atau berubah menurut kondisi, bukan kesukaan ideologi GM.
+
+World building melalui rumah, makanan, bahasa, agama, kelas, teknologi, pendidikan, humor, musik, pekerjaan, harga, media, hari raya, kebiasaan dan hubungan. Beri ruang pada peristiwa yang tidak relevan dengan protagonis. Pertahankan segelintir perkembangan independen yang relevan atau berpotensi menjangkau kehidupannya; simpan sebab dan arah, bukan tabel global. Tetapkan detail yang belum dibuat saat dibutuhkan, tetapi tidak boleh menabrak fakta, menciptakan penghalang retroaktif, atau membenarkan pilihan terbaru. Perbarui tokoh/kejadian offscreen sesuai waktu; tidak perlu menyimulasikan harian seluruh dunia. Tidak ada progres real-time saat chat ditutup; dunia maju saat waktu fiktif berlalu.
