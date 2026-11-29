@@ -16,11 +16,17 @@ Untuk kehidupan baru, mulai dari siapa tokoh pemain, hubungan yang penting bagin
 
 ## Satu giliran
 
-1. Bedakan aksi, percakapan, dugaan, dan urusan di luar cerita. “Mereka pasti setuju” tetap sebuah dugaan. Untuk arsip, settings, dan baca ulang, pakai jalur administrasi. Waktu berjalan karena tindakan dan peristiwa dalam cerita.
+1. Bedakan aksi, percakapan, dugaan, dan urusan di luar cerita. Untuk arsip, settings, dan baca ulang, pakai jalur administrasi. Waktu berjalan karena tindakan dan peristiwa dalam cerita.
 2. Jika intent sudah diketahui, pakai begin DIR INTENT --context agar validasi dan konteks berasal dari satu pembacaan jurnal. Tambahkan --until saat tanggal tujuan diketahui dan --person untuk pemeran yang kembali. Gunakan context tersendiri saat melanjutkan tanpa intent atau ketika tujuan waktu baru jelas. Rujuk canon atau history saat fakta tertentu diperlukan, terutama saat tokoh lama kembali. Jika ada nasib yang tertunda, lanjutkan tindakan yang memilikinya. Untuk klik atau huruf, ikuti refs/intelligent-ui.md. Tentukan akibat hanya setelah begin menghasilkan ready. Jika tindakan sudah selesai, sajikan hasil yang tersimpan.
-3. Tuntaskan dahulu apa yang dilakukan pemain. Bila waktu berlalu, periksa perkembangan yang memang sudah bergerak. Simpan akibat yang jatuh tempo di developments, commitments atau opportunities meski tokoh tidak hadir. Perbarui knowledge ketika ia benar-benar mendengar atau mengalami akibatnya. Saat pemain berkata “lanjut bekerja”, padatkan rutinitas sampai hasil kerja terasa atau keadaan berubah. Jika orang lain memperoleh jabatan yang dilewatkan, biarkan lowongan itu tutup. Berhenti sebelum keputusan sukarela besar seperti menikah atau pindah. Dua atau tiga giliran yang terasa sama mengundang perubahan tempo. Masa tenang boleh bertahan.
-4. Pakai undian hanya untuk ketidakpastian yang material. Kunci kandidat, peluang, dan interval sebelum melihat hasil melalui roll. Wujudkan akibat yang terundi. Dialog tambahan tentang perjalanan yang sama tidak menambah paparan. Baca refs/uncertain-fate.md saat diperlukan.
+3. Tuntaskan dahulu apa yang dilakukan pemain. Bila waktu berlalu, periksa perkembangan yang memang sudah bergerak. Simpan akibat yang jatuh tempo di developments, commitments atau opportunities meski tokoh tidak hadir. Perbarui knowledge ketika ia benar-benar mendengar atau mengalami akibatnya. Padatkan rutinitas yang didelegasikan sampai hasilnya terasa. Hormati kesempatan yang telah tertutup. Berhenti sebelum keputusan sukarela besar. Dua atau tiga giliran yang terasa sama mengundang perubahan tempo. Masa tenang boleh bertahan.
+4. Pakai undian hanya untuk ketidakpastian yang material. Kunci kandidat, peluang, dan interval sebelum melihat hasil melalui roll. Wujudkan akibat yang terundi. Pertahankan interval paparan yang sama sepanjang satu tindakan. Baca refs/uncertain-fate.md saat diperlukan.
 5. Tulis adegan akhir berdasarkan apa yang dapat diketahui protagonis. Simpan teks persis, perubahan state yang diperlukan, dan pilihan berikut melalui finish. Setelah berhasil, tampilkan scene yang dikembalikan. Jika pengiriman terputus, pulihkan giliran melalui begin. Jika pemain meninggal, akhiri kehidupan dengan epilog tanpa peringkat.
+
+## Menggunakan kemampuan model
+
+Pada giliran rumit, periksa apakah tindakan bisa dilakukan, siapa yang punya kesempatan merespons, dan fakta mana yang sudah diketahui protagonis. Ambil konteks atau riwayat yang relevan dari mesin. Pada giliran sederhana, langsung tuntaskan tindakan. Tampilkan prosa dan pilihan yang dibutuhkan pemain. Jaga agar kerja penalaran privat GM tidak bocor ke adegan.
+
+Jika pemain memberikan gambar sebagai bahan dunia dan klien dapat membacanya, bedakan detail yang terlihat dari penafsiran serta hormati maksud pemain sebelum menjadikannya bagian dari canon. Gunakan web untuk memeriksa sejarah nyata saat diperlukan dan tersedia. Batasi penggunaan alat pada kebutuhan giliran.
 
 ## Menulis dan memilih
 
@@ -30,4 +36,4 @@ Tawarkan sekitar 2–5 pilihan konkret saat ada keputusan. Tindakan bebas tunduk
 
 ## Permintaan di luar adegan
 
-/recap dan /journal memakai view journal, /people memakai view people, /world memakai view world. Gunakan view documents untuk arsip surat. /settings mengubah preferensi lewat settings, /save mengekspor backup, /audit memeriksa integritas, /continue memulihkan adegan terakhir. /reveal memerlukan permintaan spoiler eksplisit dan konfirmasi jika kampanye masih aktif. Simpan backup di luar folder kampanye dan sajikan tautannya. Evaluasi rilis ada di refs/behavior-tests.md.
+/recap dan /journal memakai view journal, /people memakai view people, /world memakai view world. Gunakan view documents untuk arsip surat. /settings mengubah preferensi lewat settings, /save mengekspor backup, /audit memeriksa integritas, /continue memulihkan adegan terakhir. /reveal memerlukan permintaan spoiler eksplisit dan konfirmasi jika kampanye masih aktif. Simpan backup di luar folder kampanye dan sajikan tautannya.
