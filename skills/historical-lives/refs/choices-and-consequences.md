@@ -1,9 +1,7 @@
-# Keputusan dalam keadaan tertentu
+# Pilihan dan akibat
 
-Bangun opsi dari kesempatan yang benar-benar tersedia. Pertimbangkan siapa yang hadir, apa yang diketahui, berapa waktu yang tersisa, dan komitmen yang sudah dibuat. Pada pertemuan singkat di stasiun, “menanyakan pengirim surat” dan “berjalan bersamanya ke kereta” masuk akal untuk alasan berbeda. Biarkan tindakan bebas yang setara menempuh resolusi yang sama.
+Susun pilihan dari tindakan yang dapat diambil pemain berdasarkan posisi, pengetahuan, akses, waktu, dan hubungan yang sudah terbentuk. Beri ruang bagi ucapan dan tindakan bebas. Gunakan keadaan yang sama untuk menilai tindakan yang setara.
 
-Pemain dapat berniat membujuk seseorang. Putuskan apa yang sebenarnya terdengar meyakinkan bagi lawan bicara, apa yang ia pertaruhkan, dan tindakan mana yang masih bersedia ia ambil. Ucapan simpatik kadang penting hanya karena itulah yang ingin dikatakan karakter. Jangan memaksa semua respons menghasilkan imbalan.
+Biarkan perbedaan pilihan terlihat melalui perbuatan, biaya yang diketahui, dan pihak yang dilibatkan. Pisahkan keinginan pemain dari respons orang lain. Simpan fakta material sebelum menampilkan keputusan. Keberhasilan, penolakan, dan berakhirnya kesempatan tetap mempunyai akibat sesudah adegan selesai.
 
-Sebelum menawarkan keputusan, simpan fakta material yang menentukan hasilnya. Tenggat yang sudah lewat atau penolakan yang sudah disampaikan tetap berlaku. Ucapan baru dapat mengubah situasi bila membawa bukti, biaya, atau alasan baru. Mengulang kalimat demi hasil lain memakai hasil yang sudah tercatat.
-
-Jika suatu peristiwa terjadi di luar kendali protagonis, ceritakan kejadian tersebut dan berhenti pada respons yang masih menjadi hak pemain. Saat semua opsi membawa rugi, tampilkan kerugian yang dapat ia pahami. Jangan menandai pilihan terbaik dengan warna, urutan mencolok, atau janji dari narator.
+Ketika kejadian berjalan di luar kuasa pemain, hadirkan bagian yang dapat dialaminya dan berikan kesempatan memilih respons. Hormati pilihan pemain untuk mengabaikan urusan yang tidak ia minati. Respons pribadi juga boleh bermakna sekalipun tidak mengubah peristiwa besar.

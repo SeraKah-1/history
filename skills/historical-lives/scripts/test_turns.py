@@ -3,6 +3,7 @@ import concurrent.futures
 import copy
 import json
 import unittest
+from unittest.mock import patch
 
 import save_engine as engine
 import test_save_engine as baseline
@@ -156,3 +157,48 @@ class TurnTests(unittest.TestCase):
             engine.render(self.path, 0, self.fixture.root / 'stale.html')
         with self.assertRaises(engine.SaveError):
             engine.select(self.path, 0, 'd0', 'a')
+
+    def test_begin_with_context_reads_once_and_replays_receipt(self):
+        expected = engine.context(self.path, ['n'], '1964-05-01')
+        with patch.object(engine, 'inspect', wraps=engine.inspect) as inspect:
+            result = engine.begin(self.path, self.choice, True, ['n'], '1964-05-01')
+            inspect.assert_called_once()
+        self.assertEqual(result['context'], expected)
+        self.assertNotIn('context', engine.begin(self.path, self.choice))
+        self.roll()
+        self.assertEqual(engine.begin(self.path, self.choice, True)['context']['pending_intent'], self.choice)
+        saved = self.finish()
+        replay = engine.begin(self.path, self.choice, True)
+        self.assertEqual(replay, {'status': 'already_committed', 'scene': saved['scene']})
+
+    def test_decision_notes_cards_and_density_preserve_intent(self):
+        decision = {'id': 'pay', 'options': [{'id': 'check', 'action': 'Periksa salinan.',
+                    'public_note': 'Tutup <tengah hari>.'}],
+                    'public_refs': [{'section': 'documents', 'id': 'list'},
+                                    {'section': 'people', 'id': 'missing'}]}
+        document = {'title': 'Daftar', 'exterior': 'Cap biru', 'text': 'HIDDEN', 'read': False}
+        saved = self.finish({'decision': decision, 'knowledge': {'documents': {'list': document}}})
+        public = saved['scene']
+        self.assertEqual(public['cards'], [{'section': 'documents', 'title': 'Daftar', 'exterior': 'Cap biru'}])
+        self.assertEqual(engine.select(self.path, 1, 'pay', 'a'), public['options'][0])
+        self.assertNotIn('public_note', str(public['options']))
+        for density, expanded in [('normal', True), ('ringkas', False)]:
+            engine.settings(self.path, {'density': density})
+            output = self.fixture.root / (density + '.html')
+            engine.render(self.path, 1, output)
+            markup = output.read_text()
+            self.assertEqual('<details open>' in markup, expanded)
+            self.assertIn('Tutup &lt;tengah hari&gt;', markup)
+            self.assertNotIn('HIDDEN', markup)
+            self.assertEqual(engine.view(self.path, 'scene'), public)
+        self.assertEqual(engine.begin(self.path, self.choice)['scene'], public)
+
+    def test_letter_retry_only_recovers_the_committed_option(self):
+        original = self.finish()['scene']
+        recovered = engine.select(self.path, 0, 'd0', 'b', replay=True)
+        self.assertEqual(engine.begin(self.path, recovered)['scene'], original)
+        for decision, letter in [('d0', 'a'), ('unknown', 'b')]:
+            with self.assertRaises(engine.SaveError):
+                engine.select(self.path, 0, decision, letter, replay=True)
+        with self.assertRaises(engine.SaveError):
+            engine.select(self.path, 0, 'd0', 'b')

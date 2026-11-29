@@ -222,37 +222,83 @@ def choice_intent(state, option):
             'action_id': 'choice-' + digest(packed(ui))[:32], 'ui_action': ui}
 
 
-def select(path, revision, decision, letter):
+def select(path, revision, decision, letter, replay=False):
     with locked(path) as p:
-        state = inspect(p)['state']
+        info = inspect(p)
+        state = info['state']
+        historical = revision != state['revision']
+        if historical and replay:
+            state = next((record['state'] for record in reversed(info['records'])
+                          if record['type'] in ('init', 'commit') and record['revision'] == revision), state)
         require(state['revision'] == revision and state['decision'] and
                 state['decision']['id'] == decision, 'stale choice')
         require(isinstance(letter, str) and re.fullmatch('[A-Ta-t]', letter), 'invalid letter')
         index = ord(letter.upper()) - ord('A')
         options = state['decision']['options']
         require(index < len(options), 'option unavailable')
-        return choice_intent(state, options[index])
+        intent = choice_intent(state, options[index])
+        if historical:
+            receipt = info['receipts'].get(intent['action_id'])
+            require(receipt and receipt[0] == intent, 'stale choice')
+        return intent
 
 
-def scene(state, event=None):
+def scene_text(state, event):
     presentation = state['presentation']
-    visible = text_fields(presentation, ('chapter', 'location'))
     perceived = (event or {}).get('perceived')
     if obj(perceived):
         perceived = perceived.get('text')
-    visible['text'] = perceived if nonblank(perceived) else next(
+    return perceived if nonblank(perceived) else next(
         (presentation[k] for k in ('scene', 'recap') if nonblank(presentation.get(k))), '')
+
+
+PUBLIC_FIELDS = {'people': ('name', 'relationship', 'last_seen', 'known'),
+                 'world': ('title', 'text'), 'documents': ('title', 'exterior')}
+
+
+def archive_fields(section, value):
+    public = text_fields(value, PUBLIC_FIELDS[section])
+    if section == 'documents' and obj(value) and value.get('read') is True:
+        public.update(text_fields(value, ('text',)))
+    return public
+
+
+def scene(state, event=None):
+    visible = text_fields(state['presentation'], ('chapter', 'location'))
+    visible['text'] = scene_text(state, event)
     decision = state['decision']
+    if decision:
+        notes = {o['id']: o['public_note'] for o in decision['options'] if nonblank(o.get('public_note'))}
+        if notes:
+            visible['choice_notes'] = notes
+        refs = decision.get('public_refs')
+        cards = []
+        references = refs[:3] if isinstance(refs, list) else []
+        for ref in references:
+            if not obj(ref) or not identifier(ref.get('id')) or not identifier(ref.get('section')):
+                continue
+            if ref['section'] not in PUBLIC_FIELDS:
+                continue
+            section = ref['section']
+            archive = state['knowledge'].get(section)
+            fields = archive_fields(section, archive.get(ref['id'])) if obj(archive) else {}
+            if fields:
+                cards.append({'section': section, **fields})
+        if cards:
+            visible['cards'] = cards
     return {**visible, 'campaign_id': state['campaign_id'], 'revision': state['revision'],
             'date': state['date'], 'status': state['status'],
             'decision_id': decision['id'] if decision else None,
             'options': [choice_intent(state, o) for o in decision['options']] if decision else []}
 
 
-def current_scene(info):
-    event = next((record['event'] for record in reversed(info['records'])
+def latest_event(info):
+    return next((record['event'] for record in reversed(info['records'])
                   if record['type'] == 'commit'), None)
-    return scene(info['state'], event)
+
+
+def current_scene(info):
+    return scene(info['state'], latest_event(info))
 
 
 def view(path, section, item_id=None, limit=12):
@@ -274,9 +320,7 @@ def view(path, section, item_id=None, limit=12):
                 if len(entries) == limit:
                     break
             return {'entries': entries[::-1]}
-        fields = {'people': ('name', 'relationship', 'last_seen', 'known'),
-                  'world': ('title', 'text'), 'documents': ('title', 'exterior')}
-        require(section in fields, 'unknown player view')
+        require(section in PUBLIC_FIELDS, 'unknown player view')
         known = state['knowledge'].get(section, {})
         require(obj(known), 'invalid player archive')
         # Old campaigns may only have a player-facing "known" string on each person.
@@ -287,9 +331,7 @@ def view(path, section, item_id=None, limit=12):
             require(item_id in known, 'entry unavailable')
         entries = []
         for key, value in ([(item_id, known[item_id])] if item_id else list(known.items())[-limit:]):
-            public = text_fields(value, fields[section])
-            if section == 'documents' and obj(value) and value.get('read') is True:
-                public.update(text_fields(value, ('text',)))
+            public = archive_fields(section, value)
             if public:
                 entries.append({'id': key, **public})
         return {'entries': entries}
@@ -298,26 +340,30 @@ def view(path, section, item_id=None, limit=12):
 def context(path, people=(), until=None):
     with locked(path) as p:
         info = inspect(p)
-        s = info['state']
-        end = date(until) if until else timestamp(s['date']).date()
-        require(not until or end >= timestamp(s['date']).date(), 'horizon before current date')
-        focus = s.get('focus', {})
-        ids = set(focus.get('people', [])) | set(people) | {s['player_id']}
-        packet = {k: s[k] for k in ('campaign_id', 'revision', 'date', 'player_id', 'decision', 'status', 'preferences')}
-        packet['scene'] = current_scene(info)['text']
-        packet['characters'] = {k: s['characters'][k] for k in sorted(ids) if k in s['characters']}
-        packet['location'] = s['presentation'].get('location')
-        for field in ('established', 'developments', 'arcs', 'commitments', 'opportunities'):
-            visible = {}
-            for key, value in s[field].items():
-                due = value.get('due') if obj(value) else None
-                if key in focus.get(field, []) or (nonblank(due) and due <= end.isoformat()
-                                                   and value.get('status') not in FINAL):
-                    visible[key] = value
-            packet[field] = visible
-        packet['pending_intent'] = info['owner']
-        packet['pending_rolls'] = list(info['pending'].values())
-        return packet
+        return context_packet(info, people, until)
+
+
+def context_packet(info, people, until):
+    s = info['state']
+    end = date(until) if until else timestamp(s['date']).date()
+    require(not until or end >= timestamp(s['date']).date(), 'horizon before current date')
+    focus = s.get('focus', {})
+    ids = set(focus.get('people', [])) | set(people) | {s['player_id']}
+    packet = {k: s[k] for k in ('campaign_id', 'revision', 'date', 'player_id', 'decision', 'status', 'preferences')}
+    packet['scene'] = scene_text(s, latest_event(info))
+    packet['characters'] = {k: s['characters'][k] for k in sorted(ids) if k in s['characters']}
+    packet['location'] = s['presentation'].get('location')
+    for field in ('established', 'developments', 'arcs', 'commitments', 'opportunities'):
+        visible = {}
+        for key, value in s[field].items():
+            due = value.get('due') if obj(value) else None
+            if key in focus.get(field, []) or (nonblank(due) and due <= end.isoformat()
+                                               and value.get('status') not in FINAL):
+                visible[key] = value
+        packet[field] = visible
+    packet['pending_intent'] = info['owner']
+    packet['pending_rolls'] = list(info['pending'].values())
+    return packet
 
 
 def turn_status(info, intent):
@@ -332,9 +378,13 @@ def turn_status(info, intent):
     return {'status': 'ready', 'pending_rolls': list(info['pending'].values())}
 
 
-def begin(path, intent):
+def begin(path, intent, with_context=False, people=(), until=None):
     with locked(path) as p:
-        return turn_status(inspect(p), intent)
+        info = inspect(p)
+        result = turn_status(info, intent)
+        if with_context and result['status'] == 'ready':
+            result['context'] = context_packet(info, people, until)
+        return result
 
 
 def apply_changes(state, changes):
@@ -380,18 +430,47 @@ def finish(path, intent, changes, details):
 
 def render(path, revision, output):
     """Write a standalone ChatGPT inline fragment using only the player projection."""
-    public = view(path, 'scene')
+    with locked(path) as p:
+        info = inspect(p)
+        public = current_scene(info)
+        density = info['state']['preferences'].get('density')
+    compact = density in ('compact', 'ringkas', 'padat')
     require(public['revision'] == revision, 'scene changed before rendering')
     destination = Path(output)
     require(destination.suffix == '.html' and not destination.resolve().is_relative_to(Path(path).resolve()),
             'write a new HTML fragment outside the save')
     root_id = 'hl-' + secrets.token_hex(10)
-    parts = [f'<section id="{root_id}">']
+    parts = [f'<section lang="id" aria-label="Pilihan tindakan" id="{root_id}">']
+    parts.append(f"""<style>
+#{root_id} .hl-row {{margin-block:.4em}}
+#{root_id} button {{font:inherit;text-align:start;min-height:44px;max-width:100%;
+  padding:.45em .8em;border:1px solid currentColor;border-radius:.4em;color:inherit;
+  background:transparent;cursor:pointer;overflow-wrap:anywhere}}
+#{root_id} button:focus-visible {{outline:3px solid currentColor;outline-offset:2px}}
+#{root_id} details {{margin-inline-start:.8em}}
+</style>""")
+    for card in public.get('cards', []):
+        section = card['section']
+        fallback = {'people': 'Tokoh', 'world': 'Kabar', 'documents': 'Dokumen'}[section]
+        heading = card.get('name') or card.get('title') or fallback
+        parts.append(f'<details><summary>{html.escape(heading)}</summary>')
+        for key, value in card.items():
+            if key not in ('section', 'name', 'title'):
+                parts.append(f'<p>{html.escape(value)}</p>')
+        parts.append('</details>')
     for index, intent in enumerate(public['options']):
         label = html.escape(f"{chr(65 + index)}. {intent['action']}")
         payload = html.escape(packed(intent).decode(), quote=True)
-        parts.append(f'<button type="button" hidden data-turn="{payload}">{label}</button>')
-        parts.append(f'<p class="hl-text">{label}</p>')
+        parts.append(f'<div class="hl-row"><button type="button" hidden data-turn="{payload}">{label}</button>')
+        parts.append(f'<span class="hl-text">{label}</span>')
+        note = public.get('choice_notes', {}).get(intent['ui_action']['option_id'])
+        if note:
+            expanded = '' if compact else ' open'
+            parts.append(f'<details{expanded}><summary>Pertimbangan {chr(65 + index)}</summary><p>{html.escape(note)}</p></details>')
+        parts.append('</div>')
+    if public['status'] == 'active':
+        hint = 'Balas dengan huruf atau tulis tindakan sendiri.' if public['options'] else 'Tulis tindakanmu di chat.'
+        parts.append(f'<p>{hint}</p>')
     parts.append(f'<p aria-live="polite"></p><script>(() => {{ const panel = document.getElementById("{root_id}");')
     parts.append("""
   const choices = [...panel.querySelectorAll('button')];
@@ -403,15 +482,15 @@ def render(path, revision, output):
     button.addEventListener('click', async () => {
       if (button.disabled) return;
       choices.forEach(choice => { choice.disabled = true; });
+      status.textContent = 'Mengirim pilihan…';
       try {
         await window.openai.sendFollowUpMessage({
           prompt: 'HL_ACTION ' + button.dataset.turn,
           title: button.textContent.slice(0, 250)
         });
-        status.textContent = 'Jika pesan belum terkirim, balas dengan huruf pilihan.';
+        status.textContent = 'Pilihan terkirim. Jika adegan belum muncul, balas dengan huruf yang sama.';
       } catch {
         status.textContent = 'Pilihan belum terkirim. Balas dengan huruf pilihan.';
-      } finally {
         choices.forEach(choice => { choice.disabled = false; });
       }
     });
@@ -430,11 +509,12 @@ def inspect(p):
     records=[]; prev='0'*64; state=None; pending={}; rolls_seen=set(); actions=set(); decisions=set()
     owner = None
     receipts = {}
+    canon_hash = digest(canon)
     for raw in data.splitlines():
         r=loads(raw); require(obj(r),'invalid journal record')
         unsigned={k:v for k,v in r.items() if k!='hash'}
         require(r.get('prev')==prev and r.get('hash')==digest(packed(unsigned)),'ledger hash mismatch')
-        require(r.get('canon_hash')==digest(canon),'canon changed')
+        require(r.get('canon_hash')==canon_hash,'canon changed')
         kind=r.get('type')
         if state is None:
             require(kind=='init' and r.get('revision')==0,'missing initial record')
@@ -597,7 +677,10 @@ def main():
         return p
     cmd('init',['dir','canon','state']); cmd('load',['dir']); cmd('check-action',['dir','action']); cmd('roll',['dir','rev','event_id','plan']); cmd('commit',['dir','rev','state','event']); h=cmd('history',['dir']); h.add_argument('--query',default=''); h.add_argument('--limit',type=int,default=8); cmd('audit',['dir']); cmd('recover',['dir']); cmd('export',['dir','backup']); cmd('import',['backup','dir'])
     subs.choices['roll'].add_argument('intent')
-    cmd('begin', ['dir','intent'])
+    start = cmd('begin', ['dir','intent'])
+    start.add_argument('--context', action='store_true')
+    start.add_argument('--person', action='append', default=[])
+    start.add_argument('--until')
     cmd('finish', ['dir','intent','changes','event'])
     cmd('settings', ['dir','values'])
     cmd('adopt', ['dir','intent'])
@@ -608,6 +691,7 @@ def main():
     pub.add_argument('--id')
     pub.add_argument('--limit', type=int, default=12)
     choose = cmd('select', ['dir','rev','decision','letter'])
+    choose.add_argument('--replay', action='store_true')
     cmd('render', ['dir','rev','output'])
     a=parser.parse_args()
     try:
@@ -616,12 +700,12 @@ def main():
         elif a.cmd=='check-action': r=check_action(a.dir,read_json(a.action))
         elif a.cmd=='roll': r=roll(a.dir,a.rev,a.event_id,read_json(a.plan),read_json(a.intent))
         elif a.cmd=='commit': r=commit(a.dir,a.rev,read_json(a.state),read_json(a.event))
-        elif a.cmd=='begin': r=begin(a.dir,read_json(a.intent))
+        elif a.cmd=='begin': r=begin(a.dir,read_json(a.intent),a.context or a.person or a.until,a.person,a.until)
         elif a.cmd=='finish': r=finish(a.dir,read_json(a.intent),read_json(a.changes),read_json(a.event))
         elif a.cmd=='context': r=context(a.dir,a.person,a.until)
         elif a.cmd=='view': r=view(a.dir,a.section,a.id,a.limit)
         elif a.cmd=='settings': r=settings(a.dir,read_json(a.values))
-        elif a.cmd=='select': r=select(a.dir,a.rev,a.decision,a.letter)
+        elif a.cmd=='select': r=select(a.dir,a.rev,a.decision,a.letter,a.replay)
         elif a.cmd=='render': r=render(a.dir,a.rev,a.output)
         elif a.cmd=='adopt': r=adopt(a.dir,read_json(a.intent))
         elif a.cmd=='history': r=history(a.dir,a.query,a.limit)
