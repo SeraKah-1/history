@@ -39,3 +39,19 @@ Adegan ini mengandaikan pemain pernah meminta salinan daftar upah dan tahu pemba
 Menitipkan salinan pada Sari memungkinkan pemain tetap di meja untuk membagikan upah. Menahan kedua lembar sampai mandor mencocokkannya memakai waktu orang yang sudah antre. Menanyakan perbedaan itu kepada Sari memberi ruang percakapan, termasuk kemungkinan bahwa ia sendiri baru melihatnya. Ketiga tindakan bisa masuk akal. Jangan tetapkan siapa yang mengubah daftar hanya dari hilangnya satu cap.
 
 Jika pemain menitipkan salinan, mulai giliran berikutnya dari pekerjaan yang tetap ia jalankan. Orang kesembilan sudah pulang membawa upah ketika Sari kembali dengan tanda terima. Jika pemain menahan pembayaran, biarkan orang pertama dalam antrean ikut bertindak, misalnya meminta uangnya lebih dulu karena perahunya segera berangkat, bila jadwal perahu sudah diketahui. Bila pemain memilih mendengar Sari, beri jawaban sebatas pengalamannya, lalu beri ruang untuk diam. Perbedaan jalur tampak lewat siapa memegang bukti, siapa menunggu, dan siapa sempat bicara.
+
+## Menulis dari hari yang sedang dijalani
+
+Hilary Mantel membahas pilihan penulis fiksi sejarah ketika dua orang berbicara di sebuah ruangan. Masing-masing datang membawa kehidupan panjang. Hanya bagian yang bekerja pada pertemuan itu perlu masuk halaman. Dalam kampanye, tentukan dulu apa yang tokoh harapkan akan terjadi besok. Lalu pilih satu detail yang bisa ia lihat atau dengar hari ini yang membuat harapan itu goyah. Ini memberi pembaca sesuatu untuk diikuti bahkan ketika ia sudah tahu bagaimana sejarah besarnya berakhir. [Mantel, Reith Lecture keempat](https://downloads.bbc.co.uk/radio4/reith2017/reith_2017_hilary_mantel_lecture%204.pdf)
+
+Pramoedya Ananta Toer menceritakan bahwa ketika ditahan di Buru dan akses menulis dibatasi, ia menyampaikan garis besar cerita kepada sesama tahanan secara lisan. Detailnya ia tulis setelah ada kertas. Untuk menerapkannya, coba ceritakan kembali bab terakhir dalam satu tarikan napas. Kalau yang teringat hanya nama dan tanggal, cari perbuatan yang mengubah hubungan dua orang. Biarkan satu akibat perbuatan itu muncul kembali beberapa giliran kemudian. [Wawancara Pramoedya](https://progressive.org/magazine/pramoedya-ananta-toer-interview/)
+
+**Adegan rekaan untuk latihan.** Dalam kampanye ini seorang guru meminta muridnya memakai belakang papan tulis untuk mencatat pesan selama ia pergi. Pagi itu ia pergi meminjam kapur. Ketika kabar kemerdekaan tiba dari luar kota, pemain menjaga kelas.
+
+> Waktu kau balik papan itu, di belakangnya sudah ada dua kata, ditulis sebesar-besarnya sampai huruf terakhir turun ke bingkai. INDONESIA MERDEKA. Di bawahnya, dengan tulisan kecil, ada nama Darto.
+>
+> “Bapak bilang tiap pesan mesti ada namanya,” kata Darto. “Tapi yang dengar itu kakak saya. Apa mesti saya ganti?”
+>
+> Seorang anak di bangku depan sudah membuka buku untuk menyalin. Ia menunggu jawabanmu.
+
+Pembaca tahu arti dua kata itu bagi sejarah Indonesia. Di ruang kelas, pertanyaannya lebih dekat. Darto bersedia memberi nama pada kabar yang ia terima dari kakaknya. Apakah pemain mengizinkan anak-anak menyalin sekarang, menanyakan apa persisnya yang didengar sang kakak, atau berbuat lain? Jika mereka menyalin, salah satu buku bisa membawa kabar pulang lebih dulu daripada guru. Jika pemain memeriksa sumber, ceritakan jawaban sang kakak sejauh yang ia dengar. Bila bertahun-tahun kemudian Darto mengenang hari itu, ia mungkin paling ingat namanya sendiri di papan. Biarkan ingatan itu menjadi milik Darto. Semua tokoh, kelas, dan percakapan dalam latihan ini rekaan.

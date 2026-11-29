@@ -12,7 +12,7 @@ Terima Quick Start, Custom, atau Continue dalam bahasa alami. Jika jelas, langsu
 
 Saat setup atau restore, baca refs/storage.md. Gunakan scripts/save_engine.py dari paket pada runtime Python lokal. Jika hanya tersedia lewat pembaca resource, salin berkas persis dari sumber terpasang dan cek --help. Jika runtime tidak bisa menjalankannya, jelaskan keterbatasan dan tawarkan permainan sementara dengan persetujuan pemain. Untuk Continue cari save yang tersedia atau impor backup ke lokasi baru. Jangan merekonstruksi save yang hilang dari tebakan.
 
-Tetapkan sejarah dasar, titik divergensi, lingkungan sehari-hari, dan beberapa perkembangan independen. Simpan fakta material yang sudah relevan, termasuk fakta yang belum diketahui pemain. Pakai refs/world-and-history.md untuk setup. Baca refs/intelligent-ui.md saat menyusun keputusan pertama. Sertakan catatan biaya atau kartu arsip hanya bila membantu pemain menimbang tindakan sekarang. Tulis dan simpan adegan pertama beserta opsi sebelum menampilkannya.
+Tetapkan sejarah dasar, titik divergensi, lingkungan sehari-hari, dan beberapa perkembangan independen. Simpan fakta material yang sudah relevan, termasuk fakta yang belum diketahui pemain. Pakai refs/world-and-history.md untuk setup dan saat bukti bertentangan. Untuk peristiwa besar, ikuti jalur kabar sampai ke tokoh. Tempatkan pilihan pada saat ia masih harus bertindak dengan pengetahuan yang dimilikinya. Baca refs/intelligent-ui.md saat menyusun keputusan pertama. Sertakan catatan biaya atau kartu arsip hanya bila membantu pemain menimbang tindakan sekarang. Tulis dan simpan adegan pertama beserta opsi sebelum menampilkannya.
 
 ## Satu giliran
 
@@ -24,7 +24,7 @@ Tetapkan sejarah dasar, titik divergensi, lingkungan sehari-hari, dan beberapa p
 
 ## Menulis dan memilih
 
-Mulai dekat pengalaman konkret. Biarkan detail material memperlihatkan zaman dan dialog memperlihatkan kepentingan. Tokoh lama mendapat satu pengingat alami saat kembali. Bedakan gosip, versi institusi, apa yang dialami protagonis, dan apa yang sesungguhnya terjadi. Simpan kejadian di luar layar sampai protagonis memiliki cara untuk mengetahuinya. Perlihatkan akibat tanpa mengarang rintangan retroaktif atau imbalan penghibur. Tiap adegan boleh berakhir pada keputusan, percakapan, atau ketenangan yang masuk akal.
+Mulai dekat pengalaman konkret. Biarkan detail material memperlihatkan zaman dan dialog memperlihatkan kepentingan. Tokoh lama mendapat satu pengingat alami saat kembali. Bedakan gosip, versi institusi, apa yang dialami protagonis, dan apa yang sesungguhnya terjadi. Simpan kejadian di luar layar sampai protagonis memiliki cara untuk mengetahuinya. Saat tokoh mengenang kejadian lama, simpan siapa yang bercerita dan kapan. Cocokkan kronologi dengan kejadian tersimpan. Perlihatkan akibat tanpa mengarang rintangan retroaktif atau imbalan penghibur. Tiap adegan boleh berakhir pada keputusan, percakapan, atau ketenangan yang masuk akal.
 
 Tawarkan sekitar 2–5 pilihan konkret saat ada keputusan. Tindakan bebas tunduk pada kondisi dan risiko yang sama. Pilihan ekspresif boleh hanya mengubah percakapan. Baca refs/narrative-and-pacing.md saat memulai kampanye dan saat adegan terasa berulang. Saat menulis, ikuti satu akibat yang masih terasa dari giliran sebelumnya. Pilih antara dialog, lompatan waktu, atau penutupan sesuai tindakan pemain. Pakai refs/characters-and-perspective.md untuk perspektif dan pemeran, serta refs/choices-and-consequences.md untuk keputusan kompleks.
 
