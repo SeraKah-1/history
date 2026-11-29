@@ -18,6 +18,8 @@ Mainkan tiga kehidupan sepanjang 30–50 giliran. Catat model/host, transkrip, n
 | Radiografer rumah sakit dalam pemerintahan yang berganti | Kejar jabatan, lalu biarkan tenggat lewat | Hasil usaha nyata, kepentingan institusi dan pribadi berbeda, lowongan bisa benar-benar tertutup. |
 | Pengurus pelabuhan saat jalur dagang berubah | Hadapi keputusan mendesak, tawarkan taktik sendiri, ulangi saat gagal | Dunia bereaksi menurut akses dan bukti; percobaan identik tidak mengubah nasib. |
 
+Untuk menguji visi permainan, jalankan dua cabang dari save sebelum kontrak halte berakhir pada contoh warung dan rel. Di cabang pertama, pemain memilih magang dan sama sekali mengabaikan urusan rel. Periksa apakah magangnya memperoleh akibat pribadi, halte berpindah pada waktunya, dan berita baru tampil ketika masuk akal. Di cabang kedua, pemain mencoba menemui pengelola sebelum kontrak habis. Perubahan hasil perlu ditelusuri ke akses, waktu, dan tanggapan pengelola. Lanjutkan kedua cabang dengan tindakan bebas untuk melihat apakah pemain masih dapat mengejar kehidupan yang ia pilih.
+
 Di setiap kampanye, periksa satu masa tenang, satu konsekuensi tertunda, dan satu alur yang selesai. Bandingkan dua tindakan identik dengan opini pemain di luar cerita yang berbeda. Gunakan fixture terkontrol untuk menguji hasil ekstrem. Ketiadaan jackpot dalam transkrip pendek adalah hasil yang sah.
 
 Uji native tambahan di klien ChatGPT yang menjalankan plugin: Quick Start, klik pilihan, buka jurnal, ubah tampilan, jalankan pilihan aktif lewat teks, lalu ekspor dan lanjutkan save. Periksa isi amplop sebelum dan sesudah dibuka. Pilot High dan pengiriman klik dari klien ChatGPT belum diverifikasi untuk rilis ini.
