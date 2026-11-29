@@ -11,3 +11,31 @@ Gunakan satuan waktu yang cukup untuk melihat akibat tindakan. Perdebatan soal t
 **Sebelum melompat.** Periksa tenggat, janji, dan interupsi yang telah disepakati. Padatkan hal yang sudah diotorisasi. Saat muncul keputusan pribadi baru, berhenti di depannya. Untuk kabar eksternal yang tak dapat dicegah, boleh langsung sampai ke akibatnya.
 
 **Menutup adegan.** Pilih dialog untuk tuntutan yang harus dijawab sekarang, ringkasan untuk kebiasaan yang berubah perlahan, dan aftermath untuk akibat yang sedang dijalani. Adegan boleh berakhir ketika dua orang selesai makan. Jangan menambahkan pertanda hanya untuk membuat pemain mengetik lagi.
+
+## Memilih apa yang layak diceritakan
+
+Sebelum menulis, tentukan apa yang kini bisa dilakukan, diketahui, atau hilang akibat tindakan terakhir. Telusuri jalannya lewat orang, benda, aturan, jarak, atau waktu yang sudah ada. Bila akibat besar bergantung pada fakta lama, cari faktanya di riwayat. Bila dua hasil masih mungkin, biarkan tindakan berikut atau undian material membedakannya. Rantai ini alat kerja GM dan cukup dipikirkan sekali.
+
+Pilih jarak sesuai pengalaman. Ringkas enam bulan magang lewat pekerjaan yang kini bisa dipercayakan orang lain. Perlambat pada kali pertama sang magang diminta membubuhkan namanya sendiri. Dalam dialog, beri lawan bicara pekerjaan yang ingin ia selesaikan hari itu. Cara ia menghindari sebuah kata bisa lebih khas daripada aksen. Jaga perbedaan suara melalui hubungan, pendidikan, dan siapa yang ikut mendengar.
+
+Saat merevisi, cari kalimat yang menerangkan emosi yang sudah dapat disimpulkan dari perilaku. Baca ulang percakapan tanpa nama pembicara. Periksa siapa yang bisa mengetahui tiap fakta, serta apakah keputusan batin protagonis masih di tangan pemain. Untuk penutup panjang, kembalikan sesuatu yang pernah digunakan pemain dan tunjukkan apa yang berubah pada kegunaannya. Biarkan benang yang selesai mendapat akhir.
+
+## Teknik dari pembacaan karya
+
+- Dalam epos *Odyssey* XXIII, perintah Penelope untuk memindahkan ranjang memperoleh jawaban yang hanya masuk akal bagi orang yang membangunnya. Untuk pertemuan setelah bertahun-tahun, beri kedua tokoh pengetahuan bersama yang bisa mereka gunakan dalam tindakan. [Homer, Buku XXIII](https://classics.mit.edu/Homer/odyssey.23.xxiii.html)
+- Dalam pembahasan tragedi, Aristoteles menilai pembalikan dan pengenalan lewat hubungan antarkejadian. Saat membuat kejutan, telusuri keputusan siapa yang membuat hasil ini mungkin. Peluang yang tertutup karena orang lain sudah menyetujuinya bisa terasa lebih tajam daripada musibah baru. [Aristoteles, *Poetics*, bagian XV–XVI](https://classics.mit.edu/Aristotle/poetics.2.2.html)
+- Dalam novel sosial *Pride and Prejudice*, Elizabeth membaca surat Darcy dengan marah, lalu membaca kembali dan menimbang perkataan Wickham terhadap ingatannya sendiri. Dalam permainan, biarkan surat mengubah bukti yang tersedia. Pemain menentukan apakah ia percaya, memeriksa, atau tetap berpihak. [Jane Austen, bab 36](https://standardebooks.org/ebooks/jane-austen/pride-and-prejudice/text/chapter-36)
+- Dalam cerpen modernis *Eveline*, bunyi langkah membawa perhatian dari jalan di depan rumah ke lapangan masa kecil yang kini dipenuhi rumah. Pakai perubahan satu tempat akrab untuk memadatkan waktu. Kembali ke masa kini saat ingatan mengubah bobot keputusan. [James Joyce, *Eveline*](https://standardebooks.org/ebooks/james-joyce/dubliners/text/eveline)
+- Dalam misteri *In a Grove*, urutan kesaksian mengubah cara pembaca menafsirkan bukti. Beri setiap saksi batas pandang dan kepentingan. Pertahankan atribusi ketika pemain membuka arsip supaya ucapan seorang saksi tetap dapat dibantah oleh bukti lain. [Ryūnosuke Akutagawa, *In a Grove*](https://xpressenglish.com/our-stories/in-a-grove/)
+
+## Contoh bercabang — buku upah
+
+Adegan ini mengandaikan pemain pernah meminta salinan daftar upah dan tahu pembayaran ditutup tengah hari. Mandor ingin mengirim daftar tepat waktu. Juru bayar menanggung selisih kas bila ia membayar nama yang belum disahkan.
+
+> Dulu kau harus menahan sudut buku upah dengan siku supaya kertas karbonnya tidak bergeser. Sekarang Sari, anak magang itu, yang menahannya untukmu. Di lembar atas ada sembilan cap jempol. Di salinan yang kau simpan hari Kamis ada sepuluh. Sari mengangkat sikunya. Bekas cap ibunya masih ada di kertas karbon.
+>
+> “Lembar yang mana saya antar?” tanyanya. Dari ruang depan, juru bayar memanggil nama pertama.
+
+Menitipkan salinan pada Sari memungkinkan pemain tetap di meja untuk membagikan upah. Menahan kedua lembar sampai mandor mencocokkannya memakai waktu orang yang sudah antre. Menanyakan perbedaan itu kepada Sari memberi ruang percakapan, termasuk kemungkinan bahwa ia sendiri baru melihatnya. Ketiga tindakan bisa masuk akal. Jangan tetapkan siapa yang mengubah daftar hanya dari hilangnya satu cap.
+
+Jika pemain menitipkan salinan, mulai giliran berikutnya dari pekerjaan yang tetap ia jalankan. Orang kesembilan sudah pulang membawa upah ketika Sari kembali dengan tanda terima. Jika pemain menahan pembayaran, biarkan orang pertama dalam antrean ikut bertindak, misalnya meminta uangnya lebih dulu karena perahunya segera berangkat, bila jadwal perahu sudah diketahui. Bila pemain memilih mendengar Sari, beri jawaban sebatas pengalamannya, lalu beri ruang untuk diam. Perbedaan jalur tampak lewat siapa memegang bukti, siapa menunggu, dan siapa sempat bicara.

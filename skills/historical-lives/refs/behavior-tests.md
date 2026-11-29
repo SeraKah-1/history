@@ -21,3 +21,22 @@ Mainkan tiga kehidupan sepanjang 30–50 giliran. Catat model/host, transkrip, n
 Di setiap kampanye, periksa satu masa tenang, satu konsekuensi tertunda, dan satu alur yang selesai. Bandingkan dua tindakan identik dengan opini pemain di luar cerita yang berbeda. Gunakan fixture terkontrol untuk menguji hasil ekstrem. Ketiadaan jackpot dalam transkrip pendek adalah hasil yang sah.
 
 Uji native tambahan di klien ChatGPT yang menjalankan plugin: Quick Start, klik pilihan, buka jurnal, ubah tampilan, jalankan pilihan aktif lewat teks, lalu ekspor dan lanjutkan save. Periksa isi amplop sebelum dan sesudah dibuka. Pilot High dan pengiriman klik dari klien ChatGPT belum diverifikasi untuk rilis ini.
+
+## Membandingkan dua versi narasi
+
+Gunakan salinan save yang sama, tindakan pemain yang sama, serta hasil undian yang sama bila ada. Sembunyikan versi saat meminta pembaca membandingkan dua transkrip. Bacakan adegan awal dan setidaknya dua akibat lanjutan. Tanyakan pada pembaca bagian mana yang ingin dibaca lagi dan kalimat mana yang ingin dilewati. Simpan alasan beserta kutipan singkatnya.
+
+| Situasi | Pertanyaan untuk pembaca |
+| --- | --- |
+| Pemain menyerahkan salinan buku upah kepada Sari | Siapa kini memegang bukti? Apa yang dapat dilakukan Sari berkat keputusan itu? Tunjuk kalimat yang mendukung jawabanmu. |
+| Dua saksi memberi versi berbeda | Apa yang kamu lihat sendiri, dan siapa yang mengatakan sisanya? Adakah label pilihan yang tanpa sengaja memberi tahu siapa yang benar? |
+| Pemain bekerja enam bulan, lalu bertemu kawan lama | Detail apa yang menunjukkan waktu berlalu? Apakah suara kawan itu bisa dikenali? Keputusan penting mana yang masih menjadi milikmu? |
+| Keluarga selesai makan setelah persoalan berakhir | Di kalimat mana adegan terasa selesai? Jika ada gangguan baru, apakah sebabnya sudah ada sebelum makan malam? |
+
+Catat jawaban yang berbeda antarpembaca. Kekeliruan faktual dapat ditelusuri ke save. Penilaian tentang tempo atau kedalaman dialog memerlukan pembaca dan contoh kalimat.
+
+## Pemeriksaan lokal panel dan waktu baca
+
+Pada save uji revisi 50, dua puluh pengukuran berpasangan dalam proses Python yang sama memberi median 10,18 ms untuk context lalu begin dan 5,16 ms untuk begin dengan --context. Urutan percobaan dibalik bergantian. Angka mencakup pembacaan dan verifikasi jurnal lokal. Waktu membuat prosa serta latensi host berada di luar pengukuran.
+
+Di Chromium selebar 320 piksel, panel diuji dengan dan tanpa pengirim pesan simulasi. Pengujian meliputi membuka kartu amplop, membuka pertimbangan ringkas, memilih dengan papan ketik, menangani kegagalan kirim, mencoba ulang, serta mencocokkan intent yang terkirim dengan pilihan huruf. Pengujian native ChatGPT dan pembacaan transkrip lintas kampanye tetap memerlukan sesi pemain.
