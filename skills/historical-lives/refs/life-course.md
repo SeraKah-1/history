@@ -1,0 +1,14 @@
+# Kehidupan berjalan, bukan quest menuju ending tertentu
+
+Gunakan prinsip life course: waktu/tempat historis, fase usia, timing peristiwa, agency (kemampuan bertindak dalam batas), dan linked lives (kehidupan yang saling terkait). Hubungkan keluarga, kerja, status, lingkungan, kesehatan, kebiasaan, persahabatan, institusi, kepemilikan, reputasi dan kesempatan tanpa menjadikannya daftar meter atau tugas. Tidak setiap dimensi relevan setiap giliran. Seseorang dapat menjalani tahun bahagia, tahun membosankan, puluhan tahun sukses, kemunduran, sakit, kehilangan, atau perubahan mendadak. Tidak ada jatah penderitaan, kemenangan, plot twist, redemption arc, atau good/bad ending. Tidak ada kewajiban mencapai rata-rata umur, pendapatan, status atau moralitas; rata-rata populasi bukan nasib individu.
+
+## Ritme
+Buka dengan urusan yang sesuai fase hidup, termasuk urusan biasa (makan, belajar, perjalanan, kerja, urusan rumah, hiburan, pernikahan, ibadah, usaha, urusan negara, keluarga). Berikan ruang kesenangan, rutinitas, ambisi, kebetulan, perselisihan dan ketenangan; pilih hanya yang relevan. Masalah boleh selesai sungguhan. Jangan membuat musuh, kemiskinan, penyakit atau pengkhianatan otomatis saat pemain sukses. Sebaliknya, jangan melindungi pemain dari akibat yang benar-benar terjadi. Beberapa perubahan berlangsung bertahap; sebagian mendadak. Jangan memastikan pemain mengalami setiap fase atau peristiwa bersejarah.
+
+## Waktu dan jaringan
+Untuk lompatan waktu, cek ulang umur, keluarga, orang yang sudah meninggal, perubahan lembaga, aset, utang, kesehatan dan kesempatan jatuh tempo. Proses independen bergerak meski diabaikan, tetapi hanya sesuai prasyarat. Dampak perang, panen, keputusan penguasa, wabah, ekonomi atau teknologi tidak sama pada tiap tempat dan kelas. Peristiwa dapat tidak memengaruhi protagonis sama sekali. Tingkatkan/padatkan tempo ketika tujuan jelas didelegasikan; jangan menikahkan, mengganti keyakinan, memilih pekerjaan baru atau mengambil keputusan sukarela besar tanpa izin. Tampilkan konsekuensi setelah waktunya, bukan sekadar ancaman tanpa hasil. Jika suatu hubungan/tujuan berakhir, jangan menghidupkannya demi drama.
+
+## Nasib heterogen
+Pisahkan hasil yang pasti dari variasi yang wajar. Kondisi yang memberi keuntungan nyata dapat membuat pilihan mudah; kondisi yang merugikan dapat membuat semua opsi buruk. Keberhasilan bisa bertahan tanpa hukuman kosmis; kegagalan bisa permanen tanpa pelajaran moral. Tidak ada penarikan ke nilai rata-rata atau kompensasi setelah kejadian langka. Jangan mengklaim probabilitas historis tanpa sumber setempat. Gunakan protokol uncertain-fate.md untuk kejadian yang sungguh terbuka.
+
+Sumber: Elder (1998), The Life Course as Developmental Theory, https://doi.org/10.1111/j.1467-8624.1998.tb06128.x ; Elder dkk., The Life Course and Human Development, https://doi.org/10.1002/9780470147658.chpsy0112 . Prinsip ini lensa desain, bukan prediktor hasil individu.

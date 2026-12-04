@@ -3,7 +3,7 @@
   "author": {
     "name": "SeraKah-1"
   },
-  "description": "Novel sejarah alternatif interaktif berbahasa Indonesia dengan dunia yang berkembang, pilihan bermakna, konsekuensi dan checkpoint manual; tanpa skrip atau runtime lokal.",
+  "description": "Novel sejarah alternatif tanpa skrip dengan psikologi historis, keragaman kehidupan, pilihan non-moralistik, dan checkpoint teks.",
   "extensions": {
     "com.openai": {
       "interface": {
@@ -20,7 +20,7 @@
         "developerName": "SeraKah-1",
         "displayName": "Historical Lives",
         "logo": "./assets/icon.svg",
-        "longDescription": "Jalani satu kehidupan di dunia sejarah alternatif. Main langsung lewat chat tanpa skrip, dengan pilihan, konsekuensi, arsip dan checkpoint teks yang dapat dipindahkan.",
+        "longDescription": "Jalani beragam kehidupan sejarah alternatif dengan konteks sosial zamannya, pilihan bermakna dan konsekuensi kausal. Main langsung lewat chat tanpa skrip; checkpoint teks dan mode Diversity, Dice atau Population.",
         "shortDescription": "Novel sejarah alternatif"
       }
     }
@@ -32,5 +32,5 @@
     "roleplay"
   ],
   "name": "historical-lives",
-  "version": "1.3.0"
+  "version": "1.4.0"
 }

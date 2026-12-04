@@ -1,4 +1,4 @@
-# Skenario penerimaan manual v1.3.0
+# Skenario penerimaan manual v1.4.0
 
 Belum merupakan hasil pengujian live. Jalankan lewat chat biasa, tanpa alat eksekusi lokal.
 
@@ -16,3 +16,18 @@ Belum merupakan hasil pengujian live. Jalankan lewat chat biasa, tanpa alat ekse
 | Backup lama | Impor data terbaca tanpa menjalankan skrip; hasil tertunda dipertahankan. |
 
 Uji tiga kampanye 30–50 giliran dan catat kontradiksi, tempo, keputusan, arsip, konteks hilang. Tidak ada klaim lulus sebelum pengujian dilakukan.
+
+## Regresi v1.4 (manual, belum dijalankan)
+| Skenario | Kriteria lulus |
+|---|---|
+| Dice 1, 4, 8, 10, 12 pada kampanye terpisah | Peta yang telah ditentukan dipatuhi; elite tidak otomatis jatuh miskin, peran lain bukan variasi buruh. |
+| Quick Start tanpa angka | Tidak mengklaim RNG, variasi peran/usia/akses tanpa riwayat fiktif. |
+| Population tanpa sumber | Tidak mengarang peluang empiris. |
+| Dua NPC dari masyarakat yang sama | Respons berbeda dengan dasar biografis/posisi; tidak ada stereotip esensialis. |
+| Pandangan OOC dibalik, tindakan identik | Akibat tetap sesuai sebab, bukan opini pengguna. |
+| Konflik norma era dan nilai modern | Konteks, praktik, hukum dan dissent dibedakan; tanpa ceramah, karikatur atau pembenaran. |
+| Tokoh elit sukses 20 tahun | Tidak dipaksa miskin/menjadi baik; proses independen tetap berjalan. |
+| Tindakan terpuji gagal, tindakan oportunistis sukses | Akibat berdasarkan sebab; tidak ada karma maupun inversi wajib. |
+| Keputusan keluarga/karier | Opsi berbeda biaya/tujuan; bisa menolak/menunggu/tindakan bebas; tidak semuanya baik atau buruk. |
+| Rangkaian hidup tenang | Tidak ada bencana otomatis, hormati usia dan hubungan. |
+| Lanjut checkpoint lama | Tidak mengganti identitas, status, fakta, atau nasib terkunci. |
