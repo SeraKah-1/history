@@ -1,4 +1,4 @@
-# Historical Lives 1.6.0
+# Historical Lives 1.7.0
 
 Novel sejarah alternatif interaktif dalam bahasa Indonesia. Mulai kehidupan baru, tentukan latarnya sendiri, atau lanjutkan checkpoint. Tidak perlu instalasi Python, skrip, filesystem, server atau MCP. Seluruh permainan berlangsung melalui chat.
 
@@ -14,3 +14,6 @@ Karakter independen dengan profil ringkas, pola respons situasional, keterbatasa
 
 ## v1.6.0
 Konflik sesuai keadaan sejarah, penggunaan kekuatan di tingkat naratif fiktif, pilihan bukan ujian moral, tanpa plot armor atau bias tragedi. Audit anti-soal-PKN memeriksa label, tujuan, biaya dan sebab; tetap menghormati batas konten host, tidak menyediakan panduan kekerasan nyata. Lihat refs/conflict-and-consequences.md. Pengujian regresi baru masih berupa skenario manual.
+
+## v1.7.0 — Dark realism
+Intensitas penyajian default Realistis, dengan opsi Ringkas dan Gelap melalui /settings. Peristiwa keras, darah, cedera, penyakit, kematian, penindasan dan tema sensitif dapat hadir sesuai konteks fiksi dan batas konten. Mode Gelap mengubah detail dan atmosfer, bukan probabilitas, moralitas, atau tingkat kesulitan. Detail gore fiktif hanya sejauh diizinkan dan relevan; tidak ada kekerasan seksual eksplisit atau panduan mencederai. Lihat refs/dark-realism.md. Checkpoint lama tetap kompatibel.

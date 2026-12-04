@@ -24,3 +24,6 @@ Untuk NPC berulang, checkpoint lengkap mencatat pembeda yang sudah ditetapkan: p
 
 ## Tambahan v1.6.0 (kompatibel)
 Catat perkembangan konflik yang relevan: pihak, kepentingan, wewenang dan kondisi yang sudah ditetapkan, keputusan, hasil, akibat langsung/tertunda, perubahan kekuasaan atau hubungan, dan sumber pengetahuan. Tidak wajib membuat meter konflik. Untuk checkpoint publik hanya informasi yang diketahui protagonis. Jangan mengubah hasil lama karena perubahan intensitas penyajian atau aturan pilihan baru.
+
+## Tambahan v1.7.0 (kompatibel)
+Catat intensitas penyajian, tema yang dibatasi, cedera/penyakit yang relevan (waktu, dampak fungsi, perawatan yang tersedia, status pemulihan, ketidakpastian), kehilangan, perubahan kehidupan sehari-hari dan akibat sosial yang diketahui. Catatan publik tidak mengungkap fakta medis atau motif orang lain yang belum diketahui. Gunakan ringkasan klinis atau naratif seperlunya, bukan arsip gore. Jika checkpoint lama tidak memiliki preferensi, default Realistis; jangan menambah luka atau retcon.
