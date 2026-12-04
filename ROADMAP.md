@@ -20,3 +20,6 @@ Local Node 22.16.0, 18 automated tests including 420 roll/threshold combinations
 
 ## Deployment model
 Portable ChatGPT plugin updated with engine and instructions; requires a connected local MCP or persistent local executor for authoritative mode. On web/mobile without service, explicit manual external dice or narrative fallback only. Desktop config in engine folder; no Python, no hosted cloud. Do not claim remote service exists. The engine is a local trusted single-user process, not security against the database owner or AI semantic bias. Next: verify desktop tool binding and run three long LLM campaigns, compare transcript with receipts; evaluate authenticated hosted service if cross-device persistence is desired.
+
+## v2.1.0 connectivity
+Shared MCP dispatcher and hl_status, private Streamable HTTP JSON transport, secure tunnel setup guide. 21/21 local tests passed on Node 22.16.0. No tunnel or cloud host provisioned; account permissions and a persistent host required. Public OAuth and multi-user account isolation not implemented. Private tunnel recommended; do not expose the private HTTP listener publicly. Live ChatGPT and narrative gameplay evaluations remain outstanding.

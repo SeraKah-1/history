@@ -1,4 +1,4 @@
-# Historical Lives 2.0.1 — Canon & Fate
+# Historical Lives 2.1.0 — Canon & Fate
 
 Novel sejarah alternatif interaktif berbahasa Indonesia. Seluruh roadmap naratif v1.8–v1.15 diintegrasikan sebagai lima domain: World, Character, Fate, Narrative, Continuity. Tidak memakai Python. V2 preserves v1.7 context, choices, diverse lives, adjustable intensity, and legacy checkpoint migration.
 
@@ -16,3 +16,6 @@ Node.js >=22.13 (tested on 22.16.0). No npm install required; uses built-in `nod
 
 ## Roadmap and validation
 Living world, imperfect information, memory/social network, path dependency/deadlines, rare nested fate, adaptive time director, diegetic UI, prehistory, legacy and generational continuity are included in the skill. Engine supports factual records and review/expiry mechanics; AI still constructs causal plans and narrates. Mechanical tests are automated; narrative tests and ChatGPT end-to-end integration are separate and not claimed passed. See `refs/authoritative-core.md`, `refs/living-world.md`, `refs/director-and-legacy.md`, and `refs/behavior-tests.md`.
+
+## v2.1 private connectivity
+Shared MCP dispatcher, `hl_status`, private Streamable HTTP JSON transport, and [secure tunnel instructions](skills/historical-lives/engine/TUNNEL.md). Use the same durable SQLite path. Local HTTP and stdio tested; no live tunnel, public OAuth, or hosted deployment has been verified.

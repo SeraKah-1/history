@@ -20,7 +20,7 @@
         "developerName": "SeraKah-1",
         "displayName": "Historical Lives",
         "logo": "./assets/icon.svg",
-        "longDescription": "Jalani kehidupan sejarah alternatif. Engine Node.js lokal opsional mengunci nasib dan menyimpan canon; mode manual tersedia ketika engine tidak terhubung. Tanpa Python.",
+        "longDescription": "Jalani kehidupan sejarah alternatif dengan canon dan Fate 0–20 melalui engine lokal atau private MCP tunnel bila terhubung. Mode manual tersedia. Tanpa Python.",
         "shortDescription": "Novel sejarah alternatif"
       }
     }
@@ -32,5 +32,5 @@
     "roleplay"
   ],
   "name": "historical-lives",
-  "version": "2.0.1"
+  "version": "2.1.0"
 }
