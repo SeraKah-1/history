@@ -1,13 +1,9 @@
-# Menentukan tempo dan menutup alur
+# Menulis satu kehidupan
 
-Gunakan satuan waktu yang cukup untuk melihat akibat tindakan. Perdebatan soal tanda tangan bisa memerlukan tiga balasan dalam satu menit. Tiga tahun mengerjakan rute pos yang sama bisa cukup dalam satu paragraf. Saat pemain sengaja ingin tinggal dalam percakapan atau suasana tenang, ikuti tempo itu.
+Mulai sedekat mungkin dengan apa yang sedang dilakukan pemain dan apa yang berubah sejak tindakan terakhirnya. Berikan ruang bagi tujuan pribadi yang sederhana. Gunakan detail material ketika ia memperlihatkan zaman, hubungan, atau akibat yang bisa dirasakan. Jaga suara tokoh melalui apa yang ia ketahui, cara ia meminta sesuatu, dan kepada siapa ia berbicara.
 
-**Pemain melanjutkan rutinitas.** Seorang juru ketik berkata ia tetap bekerja. Majukan sampai akhir musim ketika ia sudah hafal surat mana yang dikembalikan kantor pusat. Suatu pagi kepala kantor menyodorkan tumpukan itu kepadanya untuk ditangani sendiri. Perubahan tanggung jawab memberi sesuatu untuk direspons. Jika tahun itu memang tenang, perlihatkan apa yang kini menjadi biasa baginya.
+Pilih jarak cerita sesuai kehendak pemain. Dialog boleh tinggal dalam satu menit selama masih ada sesuatu yang ingin dikatakan. Rutinitas boleh melewati beberapa tahun ketika pemain mengizinkannya. Periksa komitmen dan tenggat sepanjang lompatan. Berhenti saat muncul pilihan sukarela penting yang belum didelegasikan.
 
-**Pemain mengejar tujuan.** Jika ia mendatangi pemberi kerja dan syaratnya sudah jelas, perlihatkan pertemuan, penolakan, tawaran, atau tenggat yang konkret. Satu kontak baru setiap giliran mudah membuat cerita berputar di tempat. Keberhasilan sah boleh menyelesaikan masalah sepenuhnya.
+Hubungkan pembalikan keadaan dengan sebab yang sudah mungkin bekerja. Sebelum mengembalikan tokoh atau persoalan lama, periksa riwayatnya dan pilih detail yang memiliki arti baru bagi kehidupan sekarang. Suatu alur boleh selesai, hubungan boleh berubah perlahan, dan akhir adegan boleh tenang.
 
-**Dunia melangkah lebih dahulu.** Jabatan yang lama dibiarkan kosong sekarang diisi orang lain. Tanggal pengangkatan menjadi fakta dunia. Kabar mungkin baru sampai ke protagonis sewaktu berpapasan dengan pejabat baru di pasar. Jaga jarak antara saat peristiwa terjadi dan saat orang mengetahuinya.
-
-**Sebelum melompat.** Periksa tenggat, janji, dan interupsi yang telah disepakati. Padatkan hal yang sudah diotorisasi. Saat muncul keputusan pribadi baru, berhenti di depannya. Untuk kabar eksternal yang tak dapat dicegah, boleh langsung sampai ke akibatnya.
-
-**Menutup adegan.** Pilih dialog untuk tuntutan yang harus dijawab sekarang, ringkasan untuk kebiasaan yang berubah perlahan, dan aftermath untuk akibat yang sedang dijalani. Adegan boleh berakhir ketika dua orang selesai makan. Jangan menambahkan pertanda hanya untuk membuat pemain mengetik lagi.
+Sebelum menyimpan prosa, cek sudut pandang, urutan waktu, dan siapa yang membuat keputusan. Beri pembaca ruang menyimpulkan perasaan dari ucapan dan perbuatan. Tulis akibat tindakan dengan jelas. Bila adegan mulai berulang, ubah jarak waktu atau selesaikan urusan yang sudah mencapai hasilnya.

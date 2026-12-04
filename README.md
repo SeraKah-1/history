@@ -1,21 +1,7 @@
-# Historical Lives
+# Historical Lives 1.3.0
 
-Jalani satu kehidupan di dunia sejarah alternatif. Mulai dengan **“Mulai kehidupan baru”**, atau beri GM era, tempat, dan satu hal yang penting bagi karaktermu. Pilih respons atau ketik tindakan sendiri. Masa tenang bisa berlangsung bertahun-tahun. Sebuah percakapan bisa mengubah arah hidup dalam satu sore.
+Novel sejarah alternatif interaktif dalam bahasa Indonesia. Mulai kehidupan baru, tentukan latarnya sendiri, atau lanjutkan checkpoint. Tidak perlu instalasi Python, skrip, filesystem, server atau MCP. Seluruh permainan berlangsung melalui chat.
 
-## Bermain di ChatGPT
+Ketik tindakan bebas atau pilih opsi. /journal, /people, /world, /documents dan /settings tidak memajukan waktu. /save menghasilkan checkpoint teks lengkap dengan peringatan spoiler; /continue memulihkan checkpoint atau riwayat yang masih tersedia. /audit memeriksa konsistensi sejauh konteks tersedia. Simpan checkpoint sendiri sebelum pindah sesi.
 
-Gunakan plugin pribadi Historical Lives dengan GPT-6.2 High jika tersedia. Pilihan teks bekerja melalui chat. Pada host yang mendukung fragmen inline dan pesan lanjutan, pilihan juga dapat dikirim melalui tombol. Baca ulang jurnal, arsip tokoh, atau dokumen kapan saja. Membuka amplop baru memakai satu tindakan. Mengubah tampilan lewat /settings mempertahankan waktu dan pilihan aktif.
-
-Gunakan /save untuk mendapatkan ZIP dan /continue untuk melanjutkan dari save aktif atau backup. Backup memuat informasi GM. Runtime lokal dapat hilang antarsesi; simpan ZIP saat jeda penting. Permainan persisten memerlukan Python 3.10+ dan filesystem Linux dengan flock.
-
-## Rilis 1.1.0
-
-Pengundian terikat pada tindakan. Setelah pengiriman terputus, giliran yang sudah disimpan dapat ditampilkan kembali. GM mengambil konteks adegan dan mengirim perubahan state seperlunya. Arsip pemain memiliki jalur baca tersendiri. Backup v1.0 tetap dapat dipulihkan.
-
-Jalankan tes dari root repo:
-
-```sh
-python -B -m unittest discover -s skills/historical-lives/scripts -v
-```
-
-Lihat [kontrak save](skills/historical-lives/refs/storage.md), [interaksi pilihan](skills/historical-lives/refs/intelligent-ui.md), dan [evaluasi permainan](skills/historical-lives/refs/behavior-tests.md).
+Versi ini mengganti engine dengan protokol naratif. Tidak ada autosave cloud, RNG terverifikasi, transaksi atomik, atau jaminan anti-reroll. Backup lama dapat dipulihkan hanya jika CANON.md dan kondisi terakhir serta undian tertunda dapat dibaca tanpa menjalankan kode; simpan ZIP lama. Lihat refs/storage.md dan refs/behavior-tests.md. Rilis sebelumnya tetap di riwayat Git.
