@@ -1,3 +1,5 @@
+> v2.2: Drive Native overrides transport, persistence and recovery instructions below; use refs/project-drive.md. The core plan/state schema and outcome constraints remain identical. No silent backend switch.
+
 # Prioritas v2.0
 
 Dokumen berikut mendeskripsikan mode manual dan migrasi legacy. Jika authoritative mode terhubung, refs/authoritative-core.md dan ledger adalah sumber kebenaran; jangan memakai checkpoint chat untuk menimpa DB.

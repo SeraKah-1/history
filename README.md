@@ -1,4 +1,4 @@
-# Historical Lives 2.1.0 — Canon & Fate
+# Historical Lives 2.2.0 — Project Native
 
 Novel sejarah alternatif interaktif berbahasa Indonesia. Seluruh roadmap naratif v1.8–v1.15 diintegrasikan sebagai lima domain: World, Character, Fate, Narrative, Continuity. Tidak memakai Python. V2 preserves v1.7 context, choices, diverse lives, adjustable intensity, and legacy checkpoint migration.
 
@@ -19,3 +19,6 @@ Living world, imperfect information, memory/social network, path dependency/dead
 
 ## v2.1 private connectivity
 Shared MCP dispatcher, `hl_status`, private Streamable HTTP JSON transport, and [secure tunnel instructions](skills/historical-lives/engine/TUNNEL.md). Use the same durable SQLite path. Local HTTP and stdio tested; no live tunnel, public OAuth, or hosted deployment has been verified.
+
+## v2.2 — Project Native
+Drive Native is preferred for new Project games when a live Google Docs read/write connector and Node >=22.13 sandbox with node:sqlite and engine files are actually available. Google Docs holds one append-only logical ledger per campaign; the sandbox reconstructs SQLite in memory, locks a plan, and produces a deterministic seeded result. Persist each append using requiredRevisionId and verify readback before narrative. Full backup includes original ledger and seed; legacy HL-DB/2 import is supported. See refs/project-drive.md and engine/drive-ledger.mjs. No server or Python required. Project sources alone are not a writable database. No claim that Node is present in all ChatGPT clients or that the plugin auto-attaches Project sources.

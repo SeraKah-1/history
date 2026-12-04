@@ -1,3 +1,5 @@
+> v2.2: Drive Native overrides transport, persistence and recovery instructions below; use refs/project-drive.md. The core plan/state schema and outcome constraints remain identical. No silent backend switch.
+
 # Authoritative Core v2.0 — source of truth and fate protocol
 
 ## Mode contract (read before setup)

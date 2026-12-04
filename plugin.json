@@ -3,7 +3,7 @@
   "author": {
     "name": "SeraKah-1"
   },
-  "description": "Novel sejarah alternatif dengan karakter manusiawi, dunia independen, Fate 0–20, canon otoritatif opsional dan mode manual tanpa Python.",
+  "description": "Novel sejarah alternatif dengan Fate 0–20, penyimpanan Google Drive dan engine sandbox Node.js opsional tanpa Python.",
   "extensions": {
     "com.openai": {
       "interface": {
@@ -20,7 +20,7 @@
         "developerName": "SeraKah-1",
         "displayName": "Historical Lives",
         "logo": "./assets/icon.svg",
-        "longDescription": "Jalani kehidupan sejarah alternatif dengan canon dan Fate 0–20 melalui engine lokal atau private MCP tunnel bila terhubung. Mode manual tersedia. Tanpa Python.",
+        "longDescription": "Mainkan kehidupan sejarah alternatif dengan canon Google Drive dan Fate 0–20 melalui sandbox Node.js bila tersedia. MCP dan mode manual tetap didukung.",
         "shortDescription": "Novel sejarah alternatif"
       }
     }
@@ -32,5 +32,5 @@
     "roleplay"
   ],
   "name": "historical-lives",
-  "version": "2.1.0"
+  "version": "2.2.0"
 }

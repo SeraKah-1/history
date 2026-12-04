@@ -1,3 +1,5 @@
+> v2.2: Drive Native overrides transport, persistence and recovery instructions below; use refs/project-drive.md. The core plan/state schema and outcome constraints remain identical. No silent backend switch.
+
 # Nasib: protokol authoritative dan manual v2.0
 
 Authoritative mode: gunakan refs/authoritative-core.md. Engine independen mengunci semua outcome dan patch sebelum draw 0–20. Jangan memilih sendiri hasil, mengubah rencana atau mengundi ulang. Jika koneksi gagal, hentikan kemajuan dan pulihkan action yang sama. Jangan diam-diam mengganti mode.

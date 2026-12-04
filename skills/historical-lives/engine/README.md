@@ -24,3 +24,6 @@ New-life fork preserves objective world state but clears the former protagonistâ
 
 ## v2.1 private connectivity
 Shared MCP dispatcher, `hl_status`, private Streamable HTTP JSON transport, and [secure tunnel instructions](TUNNEL.md). Use the same durable SQLite path. Local HTTP and stdio tested; no live tunnel, public OAuth, or hosted deployment has been verified.
+
+## v2.2 Drive Native (sandbox)
+Use `node drive-ledger.mjs` with JSON stdin containing `ledger`, `op`, `args`; read `../refs/project-drive.md` for live Google Docs protocol. The script returns an append-only delta and result; it never connects to Google directly. Rebuild from complete text each call; persistent canonical document is external to sandbox. Same seed and locked plan yield identical outcome after interruption. Requires Node >=22.13, not guaranteed in standard ChatGPT Code Interpreter. Full backup is exact ledger, not only HL-DB/2 archive. Run `node --test core.test.mjs http.test.mjs drive-ledger.test.mjs`. No hosting required for Drive route.

@@ -23,3 +23,6 @@ Portable ChatGPT plugin updated with engine and instructions; requires a connect
 
 ## v2.1.0 connectivity
 Shared MCP dispatcher and hl_status, private Streamable HTTP JSON transport, secure tunnel setup guide. 21/21 local tests passed on Node 22.16.0. No tunnel or cloud host provisioned; account permissions and a persistent host required. Public OAuth and multi-user account isolation not implemented. Private tunnel recommended; do not expose the private HTTP listener publicly. Live ChatGPT and narrative gameplay evaluations remain outstanding.
+
+## v2.2.0 Project Native
+Google Docs append-only logical ledger, requiredRevisionId guard, seeded deterministic sandbox resolution, verified backup/restore protocol, legacy HL-DB/2 migration, explicit fallback without server. Node >=22.13 and actual live Drive connector required. 28/28 local tests pass; live Google Docs append/readback and stale-revision refusal verified separately. Full ChatGPT client campaign and Node capability on user's client not yet verified. Document/connector size bounds; no automatic compaction. No secret campaign data or personal Drive IDs in repository. MCP backend retained.
