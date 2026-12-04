@@ -13,12 +13,12 @@
     "developerName": "SeraKah-1",
     "displayName": "Historical Lives",
     "logo": "./assets/icon.svg",
-    "longDescription": "Jalani beragam kehidupan sejarah alternatif dengan karakter independen, pilihan kausal, konsekuensi nyata dan intensitas narasi yang dapat diatur. Main langsung lewat chat tanpa skrip; checkpoint teks.",
+    "longDescription": "Jalani kehidupan sejarah alternatif. Engine Node.js lokal opsional mengunci nasib dan menyimpan canon; mode manual tersedia ketika engine tidak terhubung. Tanpa Python.",
     "shortDescription": "Novel sejarah alternatif"
   },
   "name": "historical-lives",
-  "version": "1.7.0",
-  "description": "Novel sejarah alternatif tanpa skrip dengan karakter manusiawi, konflik historis, intensitas narasi dewasa dan checkpoint teks.",
+  "version": "2.0.0",
+  "description": "Novel sejarah alternatif dengan karakter manusiawi, dunia independen, Fate 0\u201320, canon otoritatif opsional dan mode manual tanpa Python.",
   "author": {
     "name": "SeraKah-1"
   },

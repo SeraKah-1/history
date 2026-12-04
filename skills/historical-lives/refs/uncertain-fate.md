@@ -1,3 +1,7 @@
+# Prioritas v2.0
+
+Untuk authoritative mode gunakan refs/authoritative-core.md, bukan pemilihan hasil oleh GM. Dalam mode manual eksternal-dice, predeclare ambang, bands dan stakes sebelum pemain memberi angka 0–20; tidak ada RNG model yang diklaim acak. Di bawah ini hanya aturan fallback naratif/manual (pilihan eksplisit).
+
 # Nasib dan ketidakpastian tanpa RNG
 
 Tidak semua ketidakpastian harus diundi. Tentukan hasil pasti dari keadaan dunia. Untuk hasil terbuka, identifikasi paparan (peristiwa, lokasi, pelaku, interval), sebab dan kandidat yang masuk akal sebelum memilih hasil. Pertahankan kesempatan yang sama selama paparan yang sama; pesan tambahan bukan paparan baru. Hasil ekstrem boleh muncul tanpa pertanda bila konsisten, tetapi jangan menjanjikan kuota, jackpot, pity timer atau hukuman pengimbang.

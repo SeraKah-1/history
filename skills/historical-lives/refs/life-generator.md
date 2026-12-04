@@ -1,3 +1,7 @@
+# Prioritas v2.0
+
+Jika authoritative mode terhubung, Diversity memakai origin family dari hl_create (12 kategori seragam, bukan demografi), lalu detail historis dipilih sesuai kategori; jangan melakukan draw kedua untuk mengganti kategori. Population dan Custom tetap mengikuti bukti atau pilihan. Gunakan refs/authoritative-core.md.
+
 # Generator kehidupan: variasi tanpa memalsukan peluang
 
 Baca sebelum Quick Start atau Custom yang mendelegasikan latar/tokoh. Pilihan eksplisit pemain mengikat. Jangan mengisi semua bagian terbuka dengan kasus modal, miskin, buruh, tokoh baik, atau karakter biasa yang diam-diam istimewa. Jangan otomatis memilih elite, drama atau outlier sebagai koreksi. Jangan mengganti hasil karena terasa terlalu mudah, terlalu biasa, terlalu sukses atau sulit. Tidak ada kewajiban menyeimbangkan hasil antarkampanye.

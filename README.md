@@ -1,19 +1,18 @@
-# Historical Lives 1.7.0
+# Historical Lives 2.0.0 — Canon & Fate
 
-Novel sejarah alternatif interaktif dalam bahasa Indonesia. Mulai kehidupan baru, tentukan latarnya sendiri, atau lanjutkan checkpoint. Tidak perlu instalasi Python, skrip, filesystem, server atau MCP. Seluruh permainan berlangsung melalui chat.
+Novel sejarah alternatif interaktif berbahasa Indonesia. Seluruh roadmap naratif v1.8–v1.15 diintegrasikan sebagai lima domain: World, Character, Fate, Narrative, Continuity. Tidak memakai Python. V2 preserves v1.7 context, choices, diverse lives, adjustable intensity, and legacy checkpoint migration.
 
-Ketik tindakan bebas atau pilih opsi. /journal, /people, /world, /documents dan /settings tidak memajukan waktu. /save menghasilkan checkpoint teks lengkap dengan peringatan spoiler; /continue memulihkan checkpoint atau riwayat yang masih tersedia. /audit memeriksa konsistensi sejauh konteks tersedia. Simpan checkpoint sendiri sebelum pindah sesi.
+## Playing
+- **Authoritative**: Node.js 22.13+ local engine (`skills/historical-lives/engine/`) with SQLite. Start with connected MCP tools `hl_*` or authorized local CLI on persistent storage. Canon is an append-only event ledger. Outcome bands, optional exact face outcomes, patches, and extreme tiers are committed before an independent random draw. Retry returns same receipt. No silent rerolls or changing a resolved result. A local desktop package/config is available; not a remotely hosted service.
+- **Manual**: on web/mobile or other hosts without engine access, explicit external dice and text checkpoint mode; or explicitly narrative-only. No fake RNG or cloud persistence. A live authoritative game pauses if service unavailable.
 
-Versi ini mengganti engine dengan protokol naratif. Tidak ada autosave cloud, RNG terverifikasi, transaksi atomik, atau jaminan anti-reroll. Backup lama dapat dipulihkan hanya jika CANON.md dan kondisi terakhir serta undian tertunda dapat dibaca tanpa menjalankan kode; simpan ZIP lama. Lihat refs/storage.md dan refs/behavior-tests.md. Rilis sebelumnya tetap di riwayat Git.
+Use Quick Start, Custom, Continue. `/journal`, `/people`, `/world`, `/documents`, `/family`, `/assets`, `/settings`, `/audit`, `/save`, `/continue`, `/new-life`. Text freeform always available. Full backup contains spoilers; retain your own copy. Existing text checkpoints import known facts only; no fabricated legacy dice history.
 
-## v1.4.0
-Diversity sebagai default untuk variasi kelas/peran; Dice memakai sumber angka luar dan Population memakai bukti demografi jika ada. Psikologi historis berbasis konteks, bukan stereotip atau nilai modern. Life course dan pilihan tanpa karma atau jalur moral wajib. Lihat refs/historical-psychology.md, refs/life-generator.md, refs/life-course.md, refs/choices-and-consequences.md. Tidak ada klaim RNG internal.
+## Engine installation
+Node.js >=22.13 (tested on 22.16.0). No npm install required; uses built-in `node:sqlite` and `node:crypto`. See [engine README](skills/historical-lives/engine/README.md) for desktop MCP configuration, CLI, data, recovery, and limitations. Run `node --test skills/historical-lives/engine/core.test.mjs`.
 
-## v1.5.0
-Karakter independen dengan profil ringkas, pola respons situasional, keterbatasan informasi, suara dan register sosial, perubahan hubungan serta agenda sendiri. Dialog tidak otomatis menjadi petuah; sifat bijak, ramah, kasar, biasa, dan kompleks boleh muncul sesuai biografi dan konteks. Lihat refs/characters-and-perspective.md dan refs/dialogue-and-social-behavior.md. Tidak ada klaim simulasi psikologi tervalidasi.
+## Architecture
+`hl_create` / `hl_read` → `hl_plan` (durable immutable precommit) → `hl_resolve` (atomic roll/patch/receipt) → narrative constrained to public knowledge. `hl_fork` starts a different living person from same world with parent provenance. `hl_export` and `hl_import` verify archives, do not overwrite. Local SQLite at `~/.historical-lives/canon.sqlite` unless `HL_DB_PATH` is set. Not a cloud or multiuser security system; a trusted GM tool with structural validation, not semantic validation.
 
-## v1.6.0
-Konflik sesuai keadaan sejarah, penggunaan kekuatan di tingkat naratif fiktif, pilihan bukan ujian moral, tanpa plot armor atau bias tragedi. Audit anti-soal-PKN memeriksa label, tujuan, biaya dan sebab; tetap menghormati batas konten host, tidak menyediakan panduan kekerasan nyata. Lihat refs/conflict-and-consequences.md. Pengujian regresi baru masih berupa skenario manual.
-
-## v1.7.0 — Dark realism
-Intensitas penyajian default Realistis, dengan opsi Ringkas dan Gelap melalui /settings. Peristiwa keras, darah, cedera, penyakit, kematian, penindasan dan tema sensitif dapat hadir sesuai konteks fiksi dan batas konten. Mode Gelap mengubah detail dan atmosfer, bukan probabilitas, moralitas, atau tingkat kesulitan. Detail gore fiktif hanya sejauh diizinkan dan relevan; tidak ada kekerasan seksual eksplisit atau panduan mencederai. Lihat refs/dark-realism.md. Checkpoint lama tetap kompatibel.
+## Roadmap and validation
+Living world, imperfect information, memory/social network, path dependency/deadlines, rare nested fate, adaptive time director, diegetic UI, prehistory, legacy and generational continuity are included in the skill. Engine supports factual records and review/expiry mechanics; AI still constructs causal plans and narrates. Mechanical tests are automated; narrative tests and ChatGPT end-to-end integration are separate and not claimed passed. See `refs/authoritative-core.md`, `refs/living-world.md`, `refs/director-and-legacy.md`, and `refs/behavior-tests.md`.

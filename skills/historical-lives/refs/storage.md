@@ -1,3 +1,7 @@
+# Prioritas v2.0
+
+Dokumen berikut mendeskripsikan mode manual dan migrasi legacy. Jika authoritative mode terhubung, refs/authoritative-core.md dan ledger adalah sumber kebenaran; jangan memakai checkpoint chat untuk menimpa DB.
+
 # Kontinuitas tanpa runtime
 
 Sumber adalah riwayat percakapan dan checkpoint yang benar-benar dapat dibaca. Tidak ada penyimpanan privat otomatis. Gunakan revisi R0 untuk pembukaan, naik satu per tindakan selesai; waktu fiktif dapat tetap sama pada dialog. Administrasi tidak menaikkan revisi. ID kampanye dan keputusan stabil; cocokkan dengan adegan asal. Jika aksi yang sama sudah selesai dan hasilnya tersedia, tampilkan kembali; jika opsi lama lain dipilih, tampilkan keputusan aktif. Jangan klaim transaksi atomik atau deteksi duplikasi lintas sesi.
