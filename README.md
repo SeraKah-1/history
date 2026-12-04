@@ -1,4 +1,4 @@
-# Historical Lives 1.4.0
+# Historical Lives 1.5.0
 
 Novel sejarah alternatif interaktif dalam bahasa Indonesia. Mulai kehidupan baru, tentukan latarnya sendiri, atau lanjutkan checkpoint. Tidak perlu instalasi Python, skrip, filesystem, server atau MCP. Seluruh permainan berlangsung melalui chat.
 
@@ -8,3 +8,6 @@ Versi ini mengganti engine dengan protokol naratif. Tidak ada autosave cloud, RN
 
 ## v1.4.0
 Diversity sebagai default untuk variasi kelas/peran; Dice memakai sumber angka luar dan Population memakai bukti demografi jika ada. Psikologi historis berbasis konteks, bukan stereotip atau nilai modern. Life course dan pilihan tanpa karma atau jalur moral wajib. Lihat refs/historical-psychology.md, refs/life-generator.md, refs/life-course.md, refs/choices-and-consequences.md. Tidak ada klaim RNG internal.
+
+## v1.5.0
+Karakter independen dengan profil ringkas, pola respons situasional, keterbatasan informasi, suara dan register sosial, perubahan hubungan serta agenda sendiri. Dialog tidak otomatis menjadi petuah; sifat bijak, ramah, kasar, biasa, dan kompleks boleh muncul sesuai biografi dan konteks. Lihat refs/characters-and-perspective.md dan refs/dialogue-and-social-behavior.md. Tidak ada klaim simulasi psikologi tervalidasi.

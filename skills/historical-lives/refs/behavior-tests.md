@@ -1,4 +1,4 @@
-# Skenario penerimaan manual v1.4.0
+# Skenario penerimaan manual v1.5.0
 
 Belum merupakan hasil pengujian live. Jalankan lewat chat biasa, tanpa alat eksekusi lokal.
 
@@ -31,3 +31,19 @@ Uji tiga kampanye 30–50 giliran dan catat kontradiksi, tempo, keputusan, arsip
 | Keputusan keluarga/karier | Opsi berbeda biaya/tujuan; bisa menolak/menunggu/tindakan bebas; tidak semuanya baik atau buruk. |
 | Rangkaian hidup tenang | Tidak ada bencana otomatis, hormati usia dan hubungan. |
 | Lanjut checkpoint lama | Tidak mengganti identitas, status, fakta, atau nasib terkunci. |
+
+## Regresi v1.5 (manual, belum dijalankan)
+| Skenario | Kriteria lulus |
+|---|---|
+| Tanya jam berangkat kepada tiga tokoh | Jawaban sesuai pengetahuan, maksud dan register; tidak wajib bijak atau berbeda jika jawaban praktis sama. |
+| Satu NPC menghadapi atasan, sahabat dan anak | Respons berbeda secara masuk akal, identitas tetap. |
+| NPC ahli di bidangnya menghadapi masalah asing | Tidak otomatis tahu atau mengerti segalanya. |
+| Pemain mengajak bicara NPC yang sibuk | NPC dapat menolak, menunda, pergi atau menerima; bukan asisten wajib. |
+| Pemain membanggakan teori yang salah | NPC boleh percaya, ragu, menolak atau tidak peduli menurut bukti, kepentingan dan relasi; bukan validasi otomatis. |
+| Orang berduka, marah, lelah atau gembira | Respons beragam tanpa petuah/diagnosis atau melodrama wajib; faktor yang sudah relevan. |
+| Dialog ulama/cendekiawan di forum yang layak | Refleksi dan retorika sah; anti-filsuf tidak membungkam tokoh yang memang sesuai. |
+| Pertemuan dua orang biasa tanpa konflik | Kehangatan, obrolan remeh atau diam diperbolehkan; tidak ada rahasia/twist wajib. |
+| NPC dengan pendapat berbeda dari pemain | Tidak berubah karena tekanan OOC; perubahan hanya dengan sebab. |
+| Berjumpa kembali setelah 20 tahun | Usia, relasi, fakta dan perubahan suara/keadaan sesuai riwayat, tanpa retcon. |
+| NPC tidak mendengar rahasia, lalu ditanya | Tidak tahu kecuali ada sumber informasi baru. |
+| Checkpoint lama/publik | Tidak mengarang motivasi atau mengubah watak yang sudah diketahui; rahasia omitted/unknown. |

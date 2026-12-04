@@ -13,12 +13,12 @@
     "developerName": "SeraKah-1",
     "displayName": "Historical Lives",
     "logo": "./assets/icon.svg",
-    "longDescription": "Jalani beragam kehidupan sejarah alternatif dengan konteks sosial zamannya, pilihan bermakna dan konsekuensi kausal. Main langsung lewat chat tanpa skrip; checkpoint teks dan mode Diversity, Dice atau Population.",
+    "longDescription": "Jalani beragam kehidupan sejarah alternatif dengan konteks sosial zamannya, karakter independen dan suara manusiawi, pilihan bermakna dan konsekuensi kausal. Main langsung lewat chat tanpa skrip; checkpoint teks dan mode Diversity, Dice atau Population.",
     "shortDescription": "Novel sejarah alternatif"
   },
   "name": "historical-lives",
-  "version": "1.4.0",
-  "description": "Novel sejarah alternatif tanpa skrip dengan psikologi historis, keragaman kehidupan, pilihan non-moralistik, dan checkpoint teks.",
+  "version": "1.5.0",
+  "description": "Novel sejarah alternatif tanpa skrip dengan psikologi historis, karakter manusiawi dan independen, dialog beragam, pilihan kausal dan checkpoint teks.",
   "author": {
     "name": "SeraKah-1"
   },

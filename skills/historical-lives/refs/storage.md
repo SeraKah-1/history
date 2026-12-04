@@ -18,3 +18,6 @@ Backup v1.x: jika pengguna menyertakan CANON.md, STATE.json dan EVENTS.jsonl yan
 
 ## Tambahan v1.4.0 (kompatibel)
 Catat mode pemilihan kehidupan, sumber/rentang/hasil angka eksternal bila ada, dasar konteks sosial-historis dan ketidakpastian, hubungan/ikatan utama, fase hidup, akses dan sumber daya. Jangan mengarang bidang yang belum ada pada checkpoint v1.3 atau mengubah asal-usul pemain. Tambahkan informasi saat relevan tanpa retcon; rahasia tetap hanya pada checkpoint lengkap.
+
+## Tambahan v1.5.0 (kompatibel)
+Untuk NPC berulang, checkpoint lengkap mencatat pembeda yang sudah ditetapkan: pola respons situasional, register/suara, kompetensi dan batas informasi, kebutuhan/agenda, relasi, janji, pertemuan terakhir serta perubahan yang didukung kejadian. Tidak wajib seluruh bidang pada figuran. Checkpoint publik hanya memuat yang diketahui protagonis, bukan motivasi privat atau profil psikologis objektif. Jika data lama tidak ada, tandai unknown dan perluas secara wajar tanpa mengganti tindakan, identitas, sejarah atau watak yang telah terbentuk. Jangan klaim profil privat tersimpan jika konteksnya hilang.
