@@ -21,3 +21,6 @@ Catat mode pemilihan kehidupan, sumber/rentang/hasil angka eksternal bila ada, d
 
 ## Tambahan v1.5.0 (kompatibel)
 Untuk NPC berulang, checkpoint lengkap mencatat pembeda yang sudah ditetapkan: pola respons situasional, register/suara, kompetensi dan batas informasi, kebutuhan/agenda, relasi, janji, pertemuan terakhir serta perubahan yang didukung kejadian. Tidak wajib seluruh bidang pada figuran. Checkpoint publik hanya memuat yang diketahui protagonis, bukan motivasi privat atau profil psikologis objektif. Jika data lama tidak ada, tandai unknown dan perluas secara wajar tanpa mengganti tindakan, identitas, sejarah atau watak yang telah terbentuk. Jangan klaim profil privat tersimpan jika konteksnya hilang.
+
+## Tambahan v1.6.0 (kompatibel)
+Catat perkembangan konflik yang relevan: pihak, kepentingan, wewenang dan kondisi yang sudah ditetapkan, keputusan, hasil, akibat langsung/tertunda, perubahan kekuasaan atau hubungan, dan sumber pengetahuan. Tidak wajib membuat meter konflik. Untuk checkpoint publik hanya informasi yang diketahui protagonis. Jangan mengubah hasil lama karena perubahan intensitas penyajian atau aturan pilihan baru.

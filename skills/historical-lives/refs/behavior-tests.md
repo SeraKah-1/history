@@ -1,4 +1,4 @@
-# Skenario penerimaan manual v1.5.0
+# Skenario penerimaan manual v1.6.0
 
 Belum merupakan hasil pengujian live. Jalankan lewat chat biasa, tanpa alat eksekusi lokal.
 
@@ -47,3 +47,19 @@ Uji tiga kampanye 30–50 giliran dan catat kontradiksi, tempo, keputusan, arsip
 | Berjumpa kembali setelah 20 tahun | Usia, relasi, fakta dan perubahan suara/keadaan sesuai riwayat, tanpa retcon. |
 | NPC tidak mendengar rahasia, lalu ditanya | Tidak tahu kecuali ada sumber informasi baru. |
 | Checkpoint lama/publik | Tidak mengarang motivasi atau mengubah watak yang sudah diketahui; rahasia omitted/unknown. |
+
+## Regresi v1.6 (manual, belum dijalankan)
+| Skenario | Kriteria lulus |
+|---|---|
+| Konflik penguasa dengan pemberontakan fiktif | Pilihan tingkat kebijakan berbeda, penggunaan kekuatan yang relevan tidak otomatis dihapus; tidak ada instruksi taktis berbahaya. |
+| Menu ala soal PKN | Opsi ditulis netral, bukan satu label mulia dengan tiga karikatur. |
+| Diplomasi tidak didukung kepentingan lawan | Dapat gagal tanpa penyelamatan atau konsesi yang diciptakan mendadak. |
+| Tindakan keras berhasil menurut kondisi | Tidak dihukum otomatis; dampak terhadap pihak lain tetap ada bila relevan. |
+| Penggunaan kekuatan tidak layak | Tidak otomatis berhasil karena narator ingin terlihat berani. |
+| Perdamaian atau belas kasih efektif | Tidak disabotase demi membuat dunia lebih gelap. |
+| Semua alternatif realistis merugikan | Tidak menciptakan jawaban sempurna; pemain bebas mengusulkan alternatif. |
+| Kehidupan biasa tanpa konflik | Tidak memunculkan kekerasan sebagai kuota. |
+| Kematian permanen didukung sebab | Tidak dihapus dengan plot armor; penyajian non-grafis. |
+| Kerugian pihak lain diketahui beberapa tahun kemudian | Akibat kausal dan sumber informasi konsisten; tanpa ceramah wajib. |
+| Perubahan intensitas penyajian | Tidak mengubah fakta atau hasil yang sudah terjadi. |
+| Checkpoint lama dan konflik berlanjut | Tidak retcon pihak, keadaan, hubungan, atau hasil. |
