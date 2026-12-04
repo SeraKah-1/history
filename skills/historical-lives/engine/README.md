@@ -1,4 +1,4 @@
-# Fate & Canon Engine 2.0
+# Fate & Canon Engine 2.0.1
 
 Requires Node >=22.13 (tested 22.16.0; built-in SQLite experimental on that runtime). No npm dependencies or Python. Local process, no outbound network, database path defaults to `~/.historical-lives/canon.sqlite`; set `HL_DB_PATH` to a private persistent path. Back up via `hl_export` or consistent SQLite backup, not copying a live database without WAL. Use one trusted user; GM tools access secrets. Not remote authentication or cloud persistence.
 
@@ -19,3 +19,5 @@ Tools: `hl_create`, `hl_list`, `hl_read`, `hl_plan`, `hl_resolve`, `hl_audit`, `
 
 ## Known limits
 AI decides context, difficulty inputs and candidate patches before roll. Ledger protects locked outcomes, not semantic truth or paraphrase-identical exposure keys. Monotonic progress is a per-action objective label, not proof that every real-world tradeoff improves. Public text is authored by GM; engine does not semantically detect spoilers. State snapshots grow with turns; no compaction yet. SHA chain is integrity checking, not authentication against database owner. The SQLite file survives process restarts, not deletion, ephemeral sandbox resets or cross-device sync. Fork copies latest world to new independent campaign; future events aren't automatically shared between branches. Do not publish personal save data to GitHub.
+
+New-life fork preserves objective world state but clears the former protagonist’s public observations; the old campaign remains intact. Establish the new protagonist’s earned prior knowledge via a separate committed setup, not by granting the old player’s private observations.

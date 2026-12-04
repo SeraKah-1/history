@@ -1,4 +1,4 @@
-# Historical Lives 2.0.0 — Canon & Fate
+# Historical Lives 2.0.1 — Canon & Fate
 
 Novel sejarah alternatif interaktif berbahasa Indonesia. Seluruh roadmap naratif v1.8–v1.15 diintegrasikan sebagai lima domain: World, Character, Fate, Narrative, Continuity. Tidak memakai Python. V2 preserves v1.7 context, choices, diverse lives, adjustable intensity, and legacy checkpoint migration.
 

@@ -1,4 +1,4 @@
-# Historical Lives roadmap — status v2.0.0
+# Historical Lives roadmap — status v2.0.1
 
 The previous agreed roadmap and design discussion remain in Git history (commit 74171379e558a58156385d13a6e6620b90be0836). This version implements the local Node.js/SQLite Canon & Fate core and consolidates narrative work into five domains.
 
@@ -16,7 +16,7 @@ The previous agreed roadmap and design discussion remain in Git history (commit 
 | Migration | Legacy known facts only; full archive import verifies replay and refuses overwrite |
 
 ## Tested
-Local Node 22.16.0, 15 automated tests including 420 roll/threshold combinations, 150 mechanical turns, RNG smoke 21,000 draws, MCP stdio handshake, restart, import/export and fork. These are not actual AI gameplay tests. Semantic campaign testing, desktop client testing and remote authenticated MCP deployment remain outstanding.
+Local Node 22.16.0, 18 automated tests including 420 roll/threshold combinations, 150 mechanical turns, RNG smoke 21,000 draws, MCP stdio handshake, restart, import/export fork, isolated new-life observations, deterministic actions, and origin draw replay. These are not actual AI gameplay tests. Semantic campaign testing, desktop client testing and remote authenticated MCP deployment remain outstanding.
 
 ## Deployment model
 Portable ChatGPT plugin updated with engine and instructions; requires a connected local MCP or persistent local executor for authoritative mode. On web/mobile without service, explicit manual external dice or narrative fallback only. Desktop config in engine folder; no Python, no hosted cloud. Do not claim remote service exists. The engine is a local trusted single-user process, not security against the database owner or AI semantic bias. Next: verify desktop tool binding and run three long LLM campaigns, compare transcript with receipts; evaluate authenticated hosted service if cross-device persistence is desired.
